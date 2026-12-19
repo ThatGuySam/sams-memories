@@ -11,5 +11,8 @@
 ## Public template
 
 - Added Sam's Park, a separate study directory and a handoff example.
-- Prepared the first public release for ThatGuySam/sams-memories. Only
-  fictional data belongs in the template. Check GitHub before creating it.
+- Published the [public GitHub template](https://github.com/ThatGuySam/sams-memories)
+  at `f132f1f` on 2026-12-19. Verified anonymous access, template mode and
+  the included Park instructions. All 13 tests passed, including the check
+  that 100 sibling studies leave the current answers unchanged. The staged
+  secret scan passed. Only fictional data belongs in the template.
