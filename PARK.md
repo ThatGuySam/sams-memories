@@ -1,0 +1,51 @@
+# Park a document
+
+Ask an agent with write access to your private copy.
+
+> Use $sams-park to file this research under docs/research. Find an existing
+> study first. Index it by the question it answers, show me the next check
+> and leave my standing preferences alone.
+
+The starter includes [Sam's Park](.agents/skills/sams-park/SKILL.md). Its
+[public home](https://github.com/ThatGuySam/skills/tree/main/skills/sams-park)
+is Sam's Skills. For another project, install it separately with
+`npx skills add ThatGuySam/skills --skill sams-park`. In the bundle use
+`/sams:park`. You only need one copy.
+
+## Three places for three questions
+
+| Question | Private location | Fictional example |
+| --- | --- | --- |
+| What do we do now? | `vault/notes/` | [Current pickup rule](example/notes/seeds.md) |
+| Why did we consider changing it? | `docs/research/` | [Study directory](example-docs/research/README.md) |
+| Where should I resume? | `docs/handoffs/` or the active plan | [Next check](example-docs/handoffs/pickup.md) |
+
+The two private folders are siblings. Both are ignored by Git. A study may
+be useful for years without becoming an instruction. The memory command
+reads the vault only. Open the research directory when you need the evidence.
+The public examples use `example/` and `example-docs/` so they stay separate
+from yours.
+
+## File once, update in place
+
+1. Check the audience in `vault/access.md`. Store only material approved for
+   that audience. If access differs, keep the original separate and omit
+   restricted links and identifying titles.
+2. File a study as `docs/research/topic-YYYY-MM-DD.md`. Include the question,
+   date, evidence, limits and what would change the conclusion. Add one link
+   under that question in `docs/research/README.md`. Keep dated observations
+   intact. Link follow-ups to earlier studies.
+3. Use a single handoff per topic. Link to the study and name one next check.
+   On the second pass, update the handoff instead of starting another one.
+4. Only after an authorized decision, use [Remember](.agents/skills/remember/SKILL.md)
+   to update the short answer. Record the decision source in `vault/sources.md`.
+   Link the evidence without copying the report. Keep implementation and
+   tests in their own project.
+5. Reopen the files and follow the links in both directions. Run
+   `python3 memory.py check` for the vault. That check cannot validate a
+   study or its links. On withdrawal, check the index, studies, summaries
+   and handoffs as well as the notes.
+
+For a shared private copy, review the remote, readers and history first.
+Include `docs/` in sync only if every reader is authorized. Review the
+individual paths before removing the `/docs/` ignore rule in that copy.

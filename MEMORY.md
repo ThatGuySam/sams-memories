@@ -1,0 +1,28 @@
+# One private memory per audience
+
+1. Identify the owner, purpose and allowed readers in `vault/access.md`.
+   If absent, ask for the boundary before storing real information. Separate
+   audiences need separate private copies. A scope is a search filter only.
+2. Search before answering or saving. Use `python3 memory.py find "topic"`
+   or search current note titles, aliases and scope by hand. Open the smallest
+   useful set. Check source IDs against `vault/sources.md` and verify the
+   original before consequential use. Mention the note path, date and uncertainty.
+3. Prefer the owner's latest correction for their preferences. For shared
+   decisions use the authority named in access.md. A later recollection does
+   not overrule a signed decision. Mark unresolved conflicts disputed and
+   ask the responsible person. One observation cannot establish a preference.
+4. Apply corrections to this task immediately. Save only durable changes with
+   permission. A one-off exception belongs in this task. A repeatable process
+   belongs in a skill. Work in progress belongs in a temporary handoff.
+5. For every edit, follow the Boy Scout rule in AGENTS.md. Reopen the result
+   and disclose the path, what changed, and whether it was saved locally,
+   synced, or only proposed.
+
+For documents and research, follow [Park](PARK.md). Start with the current
+note and open only the relevant study when needed. An index entry never
+grants approval to promote a claim. Check linked documents during withdrawal.
+
+If the checker is unavailable, use the same fields and checks manually.
+Exclude retired, disputed, overdue or unsupported claims from ordinary recall.
+Read them only for an authorized historical or maintenance question.
+Do not put vault text in outgoing messages without permission.

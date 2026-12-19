@@ -1,0 +1,121 @@
+import contextlib
+import io
+import re
+import shutil
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+from unittest.mock import patch
+
+import memory
+
+
+class VaultTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.vault = self.root / "vault"
+        shutil.copytree(memory.ROOT / "example", self.vault)
+        self.note = self.vault / "notes/pickup.md"
+
+    def run_cli(self, *args):
+        out = io.StringIO()
+        with patch.object(memory, "ROOT", self.root), contextlib.redirect_stdout(out), \
+                contextlib.redirect_stderr(out):
+            code = memory.main(args)
+        return code, out.getvalue()
+
+    def test_correction(self):
+        code, result = self.run_cli("find", "pickup", "--scope", "home")
+        self.assertEqual(code, 0)
+        self.assertIn("Saturday", result)
+        self.assertNotIn("Former", result)
+        self.assertNotIn("Seed", result)
+        self.assertIn("Seed", self.run_cli("find", "pickup", "--scope", "garden-club")[1])
+        self.assertIn("No current", self.run_cli("find", "Tuesday")[1])
+
+    def test_withdrawal_blocks_recall_even_for_retired_citations(self):
+        registry = self.vault / "sources.md"
+        for state in ("withheld", "pending"):
+            for key in ("owner-01", "owner-02"):
+                original = registry.read_text()
+                registry.write_text(original.replace(key + " | reviewed", key + " | " + state))
+                code, output = self.run_cli("index")
+                self.assertEqual(code, 1)
+                self.assertIn(state, output)
+                self.assertNotIn("Saturday", output)
+                registry.write_text(original)
+
+    def test_overdue(self):
+        self.note.write_text(self.note.read_text().replace("none", "2026-01-05"))
+        notes, errors, flags = memory.inspect_vault(self.vault, date(2026, 1, 5))
+        self.assertFalse(errors)
+        self.assertTrue(flags)
+        self.assertNotIn("pickup", notes)
+
+    def test_duplicate(self):
+        shutil.copy(self.note, self.note.with_name("copy.md"))
+        self.assertIn("conflicts", self.run_cli("check")[1])
+
+    def test_dispute(self):
+        self.note.write_text(self.note.read_text().replace("current", "disputed"))
+        self.assertNotIn("Saturday", self.run_cli("index")[1])
+
+    def test_missing_evidence(self):
+        self.note.write_text(self.note.read_text().replace("owner-02", "owner-02 missing"))
+        self.assertIn("unknown", self.run_cli("check")[1])
+
+    def test_bad_date_and_missing_field(self):
+        original = self.note.read_text()
+        for invalid in ("Checked: never", "Date: 2026-01-04", "Checked: 9999-12-31"):
+            self.note.write_text(original.replace("Checked: 2026-01-04", invalid))
+            self.assertEqual(self.run_cli("check")[0], 1)
+
+    def test_reject_link(self):
+        self.note.with_name("linked.md").symlink_to(self.note)
+        self.assertEqual(self.run_cli("check")[0], 1)
+
+    def test_missing_boundary(self):
+        (self.vault / "access.md").write_text("")
+        self.assertIn("access.md", self.run_cli("index")[1])
+
+    def test_private_note_never_in_example(self):
+        self.note.write_text(self.note.read_text().replace("Saturday", "SENTINEL"))
+        shutil.copytree(memory.ROOT / "example", self.root / "example")
+        self.assertNotIn("SENTINEL", self.run_cli("--example", "index")[1])
+
+    def test_links_and_skill_entries(self):
+        root = memory.ROOT
+        self.assertEqual((root / "CLAUDE.md").read_text().strip(), "@AGENTS.md")
+        paths = [root / name for name in ("AGENTS.md", "README.md", "PROJECT.md",
+                                           "MEMORY.md", "WHY.md", "FORMAT.md", "PARK.md")]
+        paths.extend([*root.glob(".agents/skills/*/SKILL.md"),
+                 *root.glob("example/**/*.md"), *root.glob("example-docs/**/*.md")])
+        for path in paths:
+            prose = re.sub(r"^```.*?^```[ \t]*$", "", path.read_text(), flags=re.M | re.S)
+            for link in re.findall(r"\]\(([^)]+)\)", prose):
+                if not link.startswith("https://"):
+                    self.assertTrue((path.parent / link).is_file(), (path, link))
+        for name in ("sams-park", "boy-scout", "review-memory", "reset-context", "remember"):
+            self.assertTrue((root / ".claude/skills" / name / "SKILL.md").is_file())
+
+    def test_parked_studies_do_not_change_recall(self):
+        docs = self.root / "docs/research"
+        docs.mkdir(parents=True)
+        before = self.run_cli("index")
+        for i in range(100):
+            (docs / f"study-{i}.md").write_text("# Proposed weekend shift")
+        self.assertEqual(self.run_cli("index"), before)
+        self.assertIn("No current", self.run_cli("find", "weekend")[1])
+        self.assertIn("Seed library", self.run_cli("find", "pickup", "--scope", "garden-club")[1])
+
+    def test_no_example_fallback(self):
+        self.vault.rename(self.root / "example")
+        self.assertEqual(self.run_cli("index")[0], 1)
+        self.assertIn("Saturday", self.run_cli("--example", "index")[1])
+
+
+if __name__ == "__main__":
+    unittest.main()
