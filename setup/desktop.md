@@ -21,6 +21,6 @@ Check for a conflicting skill first. Don't replace one silently. Avoid
 machine-wide access. If a command is missing, offer the manual route.
 
 On another device use a reviewed private sync or transfer. Confirm the
-current revision and membership first. See [Git limits](../README.md).
+current revision and membership first. See [storage limits](storage.md).
 Ask the second app a question without the answer. Compare file, date and
 source with the first. Report any stale copy. Return to [setup](../START.md).

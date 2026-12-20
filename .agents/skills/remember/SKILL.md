@@ -16,6 +16,7 @@ Read MEMORY.md. If access is read-only, propose a patch and say it is unsaved.
    only when the history matters and retention is allowed.
 3. Verify the smallest source passage. For meetings, check the speaker, date
    and whether the group decided, proposed or merely discussed something.
+   Keep weekdays as stated. Never invent a calendar date from a weekday.
    Keep decisions separate from commitments. Record owner and due date only if
    explicit. State unknowns. Never infer consent or assign work from silence.
 4. Add a short source locator with a stable ID. Pending evidence stays out of

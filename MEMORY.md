@@ -29,3 +29,9 @@ If the checker is unavailable, use the same fields and checks manually.
 Exclude retired, disputed, overdue or unsupported claims from ordinary recall.
 Read them only for an authorized historical or maintenance question.
 Do not put vault text in outgoing messages without permission.
+
+For a request to resume, look under `docs/handoffs/` in the approved
+private copy. Match project and branch before choosing the latest relevant
+handoff. Verify the current files and diff. Ask one clarifying question
+if there are multiple plausible matches. If missing, offer to park the
+current work. Never claim a past test ran in this session.

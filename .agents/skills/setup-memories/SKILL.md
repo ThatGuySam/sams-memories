@@ -1,6 +1,6 @@
 ---
 name: setup-memories
-description: Guide first setup of Sam's Memories or connect another device to an existing private vault.
+description: Only for explicit first setup of Sam's Memories or connect another device to an existing private vault. Skip ordinary project setup.
 ---
 
 Open START.md in the chosen starter root. If missing, read

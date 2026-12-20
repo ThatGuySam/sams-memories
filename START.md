@@ -8,15 +8,11 @@ files, repeating offers or asking for new permissions.
 ## Show the payoff
 
 Explain the next action. If no vault is connected, demonstrate with this
-fictional handoff immediately. Both timeouts returned 1,000 of 1,247 rows.
-The next agent should check pagination. Cite this paragraph or the
-[handoff](example-docs/export/docs/handoffs/export.md) if opened.
-Never save example data. A possible opening follows.
+fictional example immediately. Never save example data.
 
-> I’ll check what this app can save. In this sample handoff, Claude Code
-> already tried a longer timeout. Codex can go straight to checking why
-> the export stops after page one. What would you like to pick up in a
-> fresh session?
+> I’ll check what this app can save. In this sample, you told one agent to use pnpm.
+> When you say “Set up this repo,” the next agent uses pnpm and checks the lockfile.
+> What’s one correction you keep repeating?
 
 Before privacy is clear, request only harmless examples. For an existing
 vault start with an authorized lookup instead. For an explicit import or
@@ -40,7 +36,8 @@ send private paths or queries to the public repo.
 ## Prove it works
 
 1. Say what you can actually access. Offer a separate local private folder
-   by default. If needed, use the private template link in [README](README.md).
+   by default. Follow [storage](setup/storage.md) yourself. No GitHub required.
+   Offer Google Drive for cross-device use when suitable.
    Explain the destination and get approval before creating, connecting or
    changing settings. Never save in the public starter or push to its origin.
 2. Confirm the audience and policy before reading real content or writing.
@@ -60,8 +57,15 @@ send private paths or queries to the public repo.
    the answer, e.g. “How should you format my weekly update? Cite the file.”
    A correct guess without a file proves nothing. Report pending verification
    until a fresh reader succeeds.
-5. After the first useful result offer once, “Would you like to back up all
-   the memories this app can show you, or skip for now?” On yes follow
-   [IMPORT.md](IMPORT.md). Respect a skip. Later, when another app comes up,
-   offer to [connect it](setup/desktop.md) to the same copy. Never bundle
-   these decisions or demand a connector to finish.
+5. After the first useful result in each new setup, offer an import once.
+   Explain the benefit even if you don't know what the app remembers.
+   “I recommend starting with preferences you’ve already taught this app. Want to
+   preview them to avoid repeating yourself, or skip for now?”
+   If memory isn't accessible, offer a pasted selection instead. If no
+   destination is ready, offer the option for later without collecting data.
+   Respect a skip. Never repeat on resume or after an explicit decline.
+   If already requested go straight to [IMPORT.md](IMPORT.md).
+   A yes starts scope selection only. A backup stays separate from recall.
+   Ask before promoting any item. Show one approved preference in action.
+6. Later, when another app comes up, offer to [connect it](setup/desktop.md)
+   to the same copy. Never require a connector to finish.

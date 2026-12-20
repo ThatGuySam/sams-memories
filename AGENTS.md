@@ -1,6 +1,9 @@
 # Sam's Memories
 
-For installation or another device follow [START.md](START.md).
+For explicit installation of Sam's Memories or a second memory device follow [START.md](START.md).
+In a configured vault, “Set up this repo” means project setup. Check the
+project’s saved setup preferences and current files first. If they conflict,
+ask before acting. Never infer permission to install or run untrusted code.
 For backups follow [IMPORT.md](IMPORT.md). For everyday requests use
 [memories](.agents/skills/memories/SKILL.md).
 

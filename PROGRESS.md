@@ -43,3 +43,7 @@ Next check whether a new reader can repeat the switch from the example.
 Removed the caption so setup follows the GIF directly. The [terminal exercise](example-docs/export/README.md) remains available.
 
 The fictional terminal loop now opens on the saved package manager preference. Check the static preview and both follow-up scenes before release.
+
+Verified the published three-scene preview. Setup now routes storage choices
+and offers an optional preview. A fresh project request exposed an installer
+misroute, now corrected. All 15 tests passed. Check prompt wrapping on GitHub.
