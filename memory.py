@@ -92,11 +92,14 @@ def inspect_vault(root, today):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--example", action="store_true", help="use only the fictional example")
-    parser.add_argument("action", choices=["check", "find", "index"])
+    parser.add_argument("action", choices=["check", "find", "index", "recall"])
     parser.add_argument("query", nargs="?")
     parser.add_argument("--scope")
     args = parser.parse_args(argv)
-    if (args.action == "find") != bool((args.query or "").strip()):
+    if args.action == "recall":
+        if not all(re.fullmatch(SLUG, arg or "") for arg in (args.scope, args.query)):
+            parser.error("recall requires an exact topic and --scope")
+    elif (args.action == "find") != bool((args.query or "").strip()):
         parser.error("supply a search phrase only for find")
     root = ROOT / ("example" if args.example else "vault")
     try:
@@ -104,6 +107,22 @@ def main(argv=None):
     except (OSError, UnicodeError) as error:
         print(f"Cannot read {root.name}. Check setup and file permissions ({type(error).__name__}).",
               file=sys.stderr)
+        return 1
+    if args.action == "recall":
+        # Never inject a partial claim or unrelated diagnostic into the answer.
+        if problems:
+            print("Vault needs review. Run check before recall.", file=sys.stderr)
+            return 1
+        for key, (fields, raw) in notes.items():
+            if fields["Scope"] == args.scope and fields["Topic"] == args.query:
+                path = f"{root.name}/notes/{key}.md"
+                if len(raw) > 2400 or len(raw.splitlines()) > 50:
+                    print(f"Review the complete note at {path}. Too long for quick recall.")
+                    return 1
+                print(path)
+                print(raw)
+                return 0
+        print("No current exact match. Check scope, topic and review status.")
         return 1
     for message in problems + reminders:
         print(message, file=sys.stderr)

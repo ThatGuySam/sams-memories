@@ -103,7 +103,8 @@ the club's Thursday rule intact.
 
 Run `python3 memory.py check` inside your private copy. Use
 `python3 memory.py find "pickup" --scope home` for up to five matching
-titles. Open the matching note to read the evidence. No command writes notes.
+titles. Know the exact topic? Try `python3 memory.py --example recall pickup --scope home`.
+No command writes notes.
 
 Read [why these rules exist](WHY.md) for the evidence and tradeoffs.
 

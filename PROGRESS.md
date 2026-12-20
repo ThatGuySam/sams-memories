@@ -27,3 +27,9 @@ Next check fresh-chat recall on each supported client as access permits.
 Added a fictional five-agent picnic story above setup. The preview shows
 the corrected answer even when animation is disabled. Verify the GIF on
 GitHub after publication. No app sessions or private notes appear in it.
+
+## Targeted recall
+
+Added one read-only command for a known scope and topic. Verified 15 public
+tests and 32 synthetic lookups across two record orders. Keep longer notes
+intact for review. Next test fuzzy discovery separately from exact lookup.

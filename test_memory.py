@@ -27,6 +27,31 @@ class VaultTests(unittest.TestCase):
             code = memory.main(args)
         return code, out.getvalue()
 
+    def test_scoped_recall(self):
+        code, result = self.run_cli("recall", "pickup", "--scope", "home")
+        self.assertEqual(code, 0)
+        self.assertEqual(result, "vault/notes/pickup.md\n" + self.note.read_text().strip() + "\n")
+        for subject, scope in [("pick", "home"), ("pickup", "office")]:
+            code, result = self.run_cli("recall", subject, "--scope", scope)
+            self.assertEqual(code, 1)
+            self.assertNotIn("Saturday", result)
+        with self.assertRaises(SystemExit):
+            self.run_cli("recall", "pickup")
+
+    def test_recall_never_truncates_or_guesses(self):
+        original = self.note.read_text()
+        for raw in [original.replace("current", "disputed"),
+                    original.replace("none", "2026-01-05"),
+                    original.replace("owner-02", "missing"),
+                    original + "x" * 2401 + " except Saturday"]:
+            self.note.write_text(raw)
+            code, output = self.run_cli("recall", "pickup", "--scope", "home")
+            self.assertEqual(code, 1)
+            self.assertNotIn("Saturday", output)
+        self.note.write_text(original)
+        shutil.copy(self.note, self.note.with_name("copy.md"))
+        self.assertEqual(self.run_cli("recall", "pickup", "--scope", "home")[0], 1)
+
     def test_correction(self):
         code, result = self.run_cli("find", "pickup", "--scope", "home")
         self.assertEqual(code, 0)
