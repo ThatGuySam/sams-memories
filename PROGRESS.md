@@ -59,3 +59,5 @@ First live copy test passed but found three overflows at 320px. Shortened the li
 Replaced the static exchange with a responsive Codex to Claude Code handoff. Verified filtered pnpm setup on a local workspace. Next inspect GitHub image selection and prompt copies.
 
 GitHub selected both animated layouts and reduced-motion stills. Recheck the revised phrase breaks at narrow widths.
+
+Updated both demo layouts and reduced-motion stills to show new-project preferences. Check GitHub assets after pushing.

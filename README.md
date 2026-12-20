@@ -4,7 +4,7 @@
   <source media="(prefers-reduced-motion: reduce) and (min-width: 768px)" srcset="assets/handoff.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/handoff-mobile.png">
   <source media="(min-width: 768px)" srcset="assets/handoff.gif">
-  <img src="assets/handoff-mobile.gif" alt="Fictional terminal demo. Codex saves a correction after using npm. Claude Code reads the shared preference and installs only the web app and its dependencies with pnpm and a frozen lockfile.">
+  <img src="assets/handoff-mobile.gif" alt="Fictional terminal demo. Asked to use pnpm for every new project, Codex replies “You're right” and offers to update only this repo’s AGENTS.md. In a new repo, Claude Code reads shared memories and starts with the latest pnpm and Oxlint.">
 </picture>
 
 ## Get started
