@@ -65,3 +65,5 @@ Updated both demo layouts and reduced-motion stills to show new-project preferen
 Neutral terminal comparison and CLI-first features added. Check the published picture and the OpenCode guide link after release.
 
 Moved the cross-agent handoff recap to the first example. Check the rendered prompt after publishing.
+
+Aligned CLI, web and mobile feature labels around one shared memory. Check the three labels on GitHub after publishing.

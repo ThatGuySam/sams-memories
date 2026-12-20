@@ -9,9 +9,9 @@
 
 ## Features
 
-- 💻 **Shared CLI memory.** [Codex, Claude Code, OpenCode and Antigravity](setup/desktop.md) can use one private folder.
-- 🌐 **Web apps.** Reuse decisions in [ChatGPT](setup/chatgpt.md) and [Claude](setup/claude.md) through connected files or attachments.
-- 📱 **Mobile apps.** Resume on your phone with a private project or a [handoff](PARK.md) snapshot.
+- 💻 **Shared CLI memory.** [Codex, Claude Code, OpenCode and Antigravity](setup/desktop.md) share one private folder.
+- 🌐 **Shared web app memory.** Connect or attach those same notes in [ChatGPT](setup/chatgpt.md) and [Claude](setup/claude.md).
+- 📱 **Shared mobile app memory.** Open the same project or attach a [handoff](PARK.md) snapshot.
 - ⚡ **Token-efficient context.** [Enable automatic recall](setup/trigger.md) to load only relevant notes.
 - 🔁 **Switch agents mid-task.** [Park](PARK.md) failed attempts and the next check together.
 - 🔍 **Trace decisions.** [Check sources](FORMAT.md) and keep proposals separate from approvals.
