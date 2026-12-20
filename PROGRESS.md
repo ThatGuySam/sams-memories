@@ -21,3 +21,9 @@
 
 Added a public setup prompt, optional snapshot import and two skill entries.
 Next check fresh-chat recall on each supported client as access permits.
+
+## Illustrated walkthrough
+
+Added a fictional five-agent picnic story above setup. The preview shows
+the corrected answer even when animation is disabled. Verify the GIF on
+GitHub after publication. No app sessions or private notes appear in it.

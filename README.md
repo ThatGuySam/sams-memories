@@ -1,8 +1,9 @@
 # Sam's Memories
 
-Tell your agent once that vegetable pickup moved to Saturday. Open a fresh
-chat next week and ask when to go. It should say **Saturday**, show where
-you corrected it, and leave your garden club's Thursday pickup alone.
+![Illustrated demo. Codex saves the picnic plan. Claude Code changes my job from cups to ice. Grok confirms Jo has cups, Antigravity drafts a reminder, and Grok Bot tells me at the store to buy just ice.](assets/picnic.gif)
+
+**Change the plan in one chat. Get the right answer in another.**
+This illustrated demo assumes each agent can read the same up-to-date private note.
 
 This is a Markdown starter for personal or team memory. You can read every
 note, change agents, and check what the next conversation will find.
