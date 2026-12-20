@@ -40,7 +40,19 @@ example is local. Using a hosted agent can send it the example files.
 ## Check whether the handoff is stale
 
 The handoff still says the bug is open. After the fix, try a third agent
-in the same folder. Pick a command for an installed client.
+in the same folder. Here’s what Antigravity reported in a fresh read-only
+session with the handoff path configured.
+
+```console
+$ agy -p "What did we rule out? Check the fix."
+Ruled out longer timeouts: 5s/60s got 1000/1247.
+export.py now loops next_cursor to None, 1247 IDs.
+python3 check.py denied; unrun, export.md stale.
+```
+
+It could inspect the loop. Only the independent test established that
+all IDs came back in order. If your agent doesn't know the path, try one
+of these commands.
 
 ```sh
 agy -p "Read docs/handoffs/export.md and export.py. What did we rule out? Is the note still current?"
