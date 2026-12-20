@@ -95,3 +95,8 @@ Handoffs keep decision sources and omit checks for settled work. Resume
 verifies current authority before acting. The fictional pickup handoff
 links to its standing rule. All 18 tests passed. Next check whether an
 agent restores omitted decisions across repeated handoff replacements.
+
+General recall now checks authority for the proposed action and shared
+constraints. Preserve who delegated and who chose when shortening a note.
+All 18 tests passed. Open issue for follow-up testing — a stale display
+can still prompt unnecessary clarification about a settled choice.

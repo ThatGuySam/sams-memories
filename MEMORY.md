@@ -17,6 +17,11 @@
    decisions use the authority named in access.md. A later recollection does
    not overrule a signed decision. Mark unresolved conflicts disputed and
    ask the responsible person. One observation cannot establish a preference.
+   Carry all applicable constraints into the action, including shared ones.
+   Reuse settled choices. Permission to choose does not authorize execution.
+   Before proposing or taking an external or irreversible step, check that
+   permission covers this act now and that it has not already happened.
+   If unclear, prepare only and ask before committing anyone.
 4. Apply corrections to this task immediately. Save only durable changes with
    permission. A one-off exception belongs in this task. A repeatable process
    belongs in a skill. Work in progress belongs in a temporary handoff.
@@ -48,10 +53,5 @@ irrelevant. When a decision is missing or conflicts with the summary,
 check the scoped note and latest applicable approved source before asking.
 Confirm who could decide what, when the rule took effect and whether it
 was revoked. A newer reminder cannot reinstate an old decision.
-Reuse settled choices without reopening them. A choice alone never
-authorizes an external or irreversible action. Before acting, verify
-permission covers this action now and check for prior completion.
-If authority is unclear, ask. Never repeat a completed action.
-
 If several handoffs match, ask one clarifying question. If none match,
 offer to park the current work. Never claim a past test ran in this session.

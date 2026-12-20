@@ -41,6 +41,8 @@ from yours.
    When replacing a handoff, carry forward links to applicable decisions.
    If no durable record exists, preserve the decision, reason, authority,
    scope and source when known. Keep open issues separate. Never invent a link.
+   Keep names or roles attached to actions. Say who delegated what to
+   whom and who made the choice. Cut headings before cutting attribution.
    Update it in place. Separate prior evidence from the current task.
    For a failed test, keep the target, revision, exact settings, observed
    result and when to retry. Distinguish a proposed fix from a verified one.
