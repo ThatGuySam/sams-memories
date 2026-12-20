@@ -1,34 +1,72 @@
 # Sam's Memories
 
-![Fictional terminal examples. A fresh agent uses pnpm and checks the lockfile, separates a proposed launch date from a decision, and skips a failed timeout fix.](assets/handoff.gif)
+![Fictional Codex session. After another npm mistake, “Set up this repo” uses pnpm with a frozen lockfile, runs tests and checks for lockfile changes.](assets/handoff.gif)
 
 ## Get started
 
 Paste this into your agent.
 
-> Set up Sam’s Memories for me using https://raw.githubusercontent.com/ThatGuySam/sams-memories/main/START.md
->
-> Choose the simplest private setup for this app. If blocked, help me attach START.md.
+```text
+Set up a private
+memory for me.
+On GitHub, open
+ThatGuySam/sams-memories
+and follow START.md.
+If blocked, help me
+get the file.
+```
 
 ## Bring your preferences with you
 
-Skip the blank slate. Setup offers a preview after your first result. You can also start here.
+Setup offers a preview after your first result. You can also start here.
 
-> Use https://raw.githubusercontent.com/ThatGuySam/sams-memories/main/IMPORT.md to show me which saved preferences I could reuse. Ask before accessing or saving anything.
+```text
+Show me which
+preferences I
+could reuse.
+On GitHub, open
+ThatGuySam/sams-memories
+and follow IMPORT.md.
+Ask before reading
+private data or saving.
+```
 
 ## Try it
 
 ### Stop repeating the same correction
 
-> Remember the correction I just made for this project. Show me what you’ll do differently next time and where you saved it.
+```text
+Remember my last
+correction for
+this project.
+Show me what changes
+next time and where
+you saved it.
+```
 
 ### Keep proposals out of the release notes
 
-> Write my release notes in my usual style from our notes. Separate approved changes from open proposals. Flag anything that still needs my call.
+```text
+Write the release
+notes in my
+usual style.
+Use approved changes.
+List open proposals
+separately for me.
+```
 
 ### Switch agents mid-task
 
-> Find this project’s latest handoff in my memories. Check what changed, skip failed approaches and run the next safe local check. Show me the result.
+```text
+Find the latest
+handoff for this
+project in my memories.
+Check what changed.
+Skip failed approaches.
+Run the next safe local
+check and show me
+the result.
+```
 
 ## Keep it private
 

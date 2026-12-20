@@ -39,8 +39,10 @@ paste a redacted selection. Never request passwords, tokens or a full inbox.
    `exports/<source>-<date>.md` (ignored by Git). Include source, scope,
    capture date, coverage, stable item references and exclusions. Keep
    raw archives outside the repo. Skip identical reruns. Use a new version
-   for changed content. Never replace originals. If read-only provide
-   an **unsaved** draft. No automatic sync.
+   for changed content. Never replace originals. If read-only, label the draft
+   **unsaved**. Show how to save it to a private folder, reopen the file
+   and compare the count and one entry. Report verification as pending
+   until confirmed. No automatic sync.
 3. Reopen and compare counts and one sample. Report saved, duplicate,
    excluded and inaccessible items, path and limits. A local copy on the
    same device still needs separate private storage for disaster recovery.
