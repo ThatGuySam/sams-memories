@@ -7,11 +7,28 @@
   <img src="assets/handoff-mobile.gif" alt="A repo-only reminder misses the next project. Shared memory starts it with pnpm and Oxlint.">
 </picture>
 
+## Universal shared memory
+
+Shared memory for any app, website or CLI that can access GitHub.
+
+- 💻 [Codex CLI](setup/desktop.md)
+- 💻 [Claude Code CLI](setup/desktop.md)
+- 💻 [OpenCode](setup/desktop.md)
+- 💻 [Antigravity CLI](setup/desktop.md)
+- 💻 [GitHub Copilot CLI](setup/desktop.md)
+- 🖥️ [Codex Mac](setup/desktop.md)
+- 🖥️ [Claude Mac](setup/claude.md)
+- 📱 [Codex iOS](https://openai.com/index/work-with-codex-from-anywhere/) via ChatGPT Remote
+- 📱 [Claude iOS](setup/claude.md)
+- 📱 [ChatGPT iOS](setup/chatgpt.md)
+- 🌐 [ChatGPT.com](https://chatgpt.com/)
+- 🌐 [Claude.ai](https://claude.ai/)
+- 🌐 [Grok.com](https://grok.com/)
+
+Give each tool access to the [same private notes](setup/storage.md). Attachments are snapshots.
+
 ## Features
 
-- 💻 **Shared CLI memory.** [Codex, Claude Code, OpenCode and Antigravity](setup/desktop.md) share one private folder.
-- 🌐 **Shared web app memory.** Connect or attach those same notes in [ChatGPT](setup/chatgpt.md) and [Claude](setup/claude.md).
-- 📱 **Shared mobile app memory.** Open the same project or attach a [handoff](PARK.md) snapshot.
 - ⚡ **Token-efficient context.** [Enable automatic recall](setup/trigger.md) to load only relevant notes.
 - 🔁 **Switch agents mid-task.** [Park](PARK.md) failed attempts and the next check together.
 - 🔍 **Trace decisions.** [Check sources](FORMAT.md) and keep proposals separate from approvals.

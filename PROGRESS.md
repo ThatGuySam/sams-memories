@@ -67,3 +67,5 @@ Neutral terminal comparison and CLI-first features added. Check the published pi
 Moved the cross-agent handoff recap to the first example. Check the rendered prompt after publishing.
 
 Aligned CLI, web and mobile feature labels around one shared memory. Check the three labels on GitHub after publishing.
+
+Separated the interface list from Features. Check the rendered list and web destinations after publishing.
