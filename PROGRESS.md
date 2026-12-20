@@ -86,3 +86,7 @@ Handoffs distinguish current work, past tests and approval. Optional topic
 aliases share a scoped answer. Check disputed overlap before reusing a name.
 Before adding aliases, update every reader. Next exercise a real rename
 with the owner's approved copy.
+
+Park now keeps a speaker's uncertainty through successive handoffs. Check
+that a reported guess, an observed date and positive feedback stay distinct
+from evidence of a decision. Template verification passed.

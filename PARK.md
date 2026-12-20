@@ -40,8 +40,11 @@ from yours.
    For a failed test, keep the target, revision, exact settings, observed
    result and when to retry. Distinguish a proposed fix from a verified one.
    For a deferred idea, keep the reason and what would reopen it.
-   Require explicit approval from the designated authority. Name the decision maker
-   and any outstanding approval. Keep unknowns explicit.
+   Preserve who reported a guess. Never promote a report into a verified
+   result or an observed value into an agreement.
+   Keep feedback in the speaker’s terms. “Looks good” records an opinion.
+   Record approval only for the action an authorized person explicitly
+   approved. Preserve who decides, what remains open and what is unknown.
 4. Only after an authorized decision, use [Remember](.agents/skills/remember/SKILL.md)
    to update the short answer. Record the decision source in `vault/sources.md`.
    Link the evidence without copying the report. Keep implementation and
