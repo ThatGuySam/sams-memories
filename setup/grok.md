@@ -7,14 +7,13 @@
   For Business or Enterprise check the [workspace](https://docs.grok.com/grok/user-guide)
   and [connector permissions](https://docs.grok.com/grok/connectors) first.
 - **[Grok Bot](https://docs.grok.com/grok-bot/skills-routines-and-automations)** —
-  Ask the bot to create a skill called memories from the [draft](../.agents/skills/memories/SKILL.md).
-  Review which bots can use it. Enable it only where intended via Connect
-  apps if offered. Invoke by name. Leave scheduled routines off.
-- **[Build CLI](https://docs.grok.com/build/features/skills-plugins-marketplaces)
-  and [Agents window](https://docs.grok.com/build/agents-window/help/customization/skills)** —
-  Open the private folder. With permission copy the draft to
-  `.grok/skills/memories/SKILL.md` if absent. Reload and check for
-  `/memories`. If missing, ask it to read the draft by path.
+  With approval, ask the Bot to create a private skill named memories from
+  the [draft](../.agents/skills/memories/SKILL.md). Keep notes out of the skill.
+  Private skills share a library across your Bots. In Connect apps, open
+  the connected count and check Private skills for the intended Bot.
+  Ask for memories by name. Verify file access separately with a harmless
+  example. If unavailable, use a selected snapshot. Leave routines off.
+- **[Grok Build or Cursor](grok-build.md)** — Use the editor or CLI guide.
 - **X, group chats and embedded clients** — Keep the demo fictional.
   Switch to a verified private workspace before opening notes.
 - **Imagine, voice integrations and API clients** — If the surface only

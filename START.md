@@ -30,7 +30,8 @@ send private paths or queries to the public repo.
 - [Claude](setup/claude.md) including iOS, chat and Cowork
 - [Desktop and CLI](setup/desktop.md) including Codex, Claude Code, OpenCode and Antigravity
 - [Meta Muse](setup/muse.md)
-- [Grok](setup/grok.md) including Bot and Build
+- [Grok Build or Cursor](setup/grok-build.md) including the editor, Agents Window and CLI
+- [Grok and Grok Bot](setup/grok.md) including web and mobile
 - Other apps can use [manual or automatic instructions](setup/trigger.md).
 
 ## Prove it works

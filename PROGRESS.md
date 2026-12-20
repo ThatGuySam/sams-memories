@@ -69,3 +69,5 @@ Moved the cross-agent handoff recap to the first example. Check the rendered pro
 Aligned CLI, web and mobile feature labels around one shared memory. Check the three labels on GitHub after publishing.
 
 Separated the interface list from Features. Check the rendered list and web destinations after publishing.
+
+Added Grok Bot and Grok Build routing, including Cursor fallback. Verify discovery in installed apps when available.

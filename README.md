@@ -16,6 +16,7 @@ Shared memory for any app, website or CLI that can access GitHub.
 - 💻 [OpenCode](setup/desktop.md)
 - 💻 [Antigravity CLI](setup/desktop.md)
 - 💻 [GitHub Copilot CLI](setup/desktop.md)
+- 🛠️ [Grok Build (formerly Cursor)](setup/grok-build.md)
 - 🖥️ [Codex Mac](setup/desktop.md)
 - 🖥️ [Claude Mac](setup/claude.md)
 - 📱 [Codex iOS](https://openai.com/index/work-with-codex-from-anywhere/) via ChatGPT Remote
@@ -24,6 +25,7 @@ Shared memory for any app, website or CLI that can access GitHub.
 - 🌐 [ChatGPT.com](https://chatgpt.com/)
 - 🌐 [Claude.ai](https://claude.ai/)
 - 🌐 [Grok.com](https://grok.com/)
+- 🤖 [Grok Bot](setup/grok.md)
 
 Give each tool access to the [same private notes](setup/storage.md). Attachments are snapshots.
 
@@ -32,7 +34,8 @@ Give each tool access to the [same private notes](setup/storage.md). Attachments
 - ⚡ **Token-efficient context.** [Enable automatic recall](setup/trigger.md) to load only relevant notes.
 - 🔁 **Switch agents mid-task.** [Park](PARK.md) failed attempts and the next check together.
 - 🔍 **Trace decisions.** [Check sources](FORMAT.md) and keep proposals separate from approvals.
-- 🔒 **Own your Markdown.** [Store it privately](setup/storage.md) and edit it anywhere.
+- 🔒 **Own your memory system.** No subscription required. [Keep your notes locally](setup/storage.md).
+- 📝 **It’s just Markdown.** No heavy compute or vector database required.
 
 ## Get started
 
