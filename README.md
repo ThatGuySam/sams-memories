@@ -1,6 +1,6 @@
 # Sam's Memories
 
-![Terminal replay. Claude Code saves a failed timeout experiment. Codex reads the handoff and fixes pagination. All 1,247 invoices export.](assets/handoff.gif)
+![Fictional terminal examples. A fresh agent uses pnpm and checks the lockfile, separates a proposed launch date from a decision, and skips a failed timeout fix.](assets/handoff.gif)
 
 ## Get started
 

@@ -63,13 +63,13 @@ For [Grok Bot](../../setup/grok.md), share the fictional note and changed
 file in a private chat and ask the same question. A good answer distinguishes
 a code change from a passing test. Supply the new output if it can't run tests.
 
-## How the replay was made
+## How the original export replay was made
 
 Claude Code read the original failing output and used Sam's Park.
 Local instructions gave both agents the handoff path, the test command,
 edit boundaries and a three-line reply limit. Codex started without the
 Claude conversation. It read the note, changed the export loop and ran
-the check. We reran it independently. The GIF retypes the prompts and
+the check. We reran it independently. The original replay retyped the prompts and
 replays the replies, omitting queue settings, permissions, tool traffic
 and waits. The original log is named run.txt here so it ships with Git.
 The two review commands above are optional variations.
