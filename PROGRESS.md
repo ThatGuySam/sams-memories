@@ -53,3 +53,5 @@ pixels in mobile Chromium. Scoped updates to relevant decisions after a
 launch draft included an unrelated handoff. Next check on native iOS.
 
 One terminal example stays readable throughout. Check each prompt on GitHub for copy accuracy and button clearance after publishing.
+
+First live copy test passed but found three overflows at 320px. Shortened the lines and separated owner and repository in prose. Recheck the published version.

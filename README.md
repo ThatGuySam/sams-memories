@@ -9,9 +9,10 @@ Paste this into your agent.
 ```text
 Set up a private
 memory for me.
-On GitHub, open
-ThatGuySam/sams-memories
-and follow START.md.
+In ThatGuySam’s
+sams-memories repo
+on GitHub, follow
+START.md.
 If blocked, help me
 get the file.
 ```
@@ -24,11 +25,13 @@ Setup offers a preview after your first result. You can also start here.
 Show me which
 preferences I
 could reuse.
-On GitHub, open
-ThatGuySam/sams-memories
-and follow IMPORT.md.
+In ThatGuySam’s
+sams-memories repo
+on GitHub, follow
+IMPORT.md.
 Ask before reading
-private data or saving.
+private data or
+saving anything.
 ```
 
 ## Try it
@@ -60,12 +63,13 @@ separately for me.
 ```text
 Find the latest
 handoff for this
-project in my memories.
+project in my
+memories.
 Check what changed.
-Skip failed approaches.
-Run the next safe local
-check and show me
-the result.
+Skip failed fixes.
+Run the next safe
+local check and
+show me the result.
 ```
 
 ## Keep it private
