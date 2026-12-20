@@ -16,6 +16,7 @@ Shared memory for any app, website or CLI that can access GitHub.
 - 💻 [OpenCode](setup/desktop.md)
 - 💻 [Antigravity CLI](setup/desktop.md)
 - 💻 [GitHub Copilot CLI](setup/desktop.md)
+- 🥧 [Pi](setup/pi.md)
 - 🪽 [Hermes Agent](setup/hermes.md)
 - 🦞 [OpenClaw](setup/openclaw.md)
 - 🛠️ [Grok Build (formerly Cursor)](setup/grok-build.md)
@@ -29,15 +30,25 @@ Shared memory for any app, website or CLI that can access GitHub.
 - 🌐 [Grok.com](setup/grok.md)
 - 🤖 [Grok Bot](setup/grok.md)
 
-Give each tool access to the [same private notes](setup/storage.md). Attachments are snapshots.
+Connect the [same private notes](setup/storage.md). Attachments are snapshots.
+Browse and edit them in [Obsidian](setup/obsidian.md).
 
 ## Features
 
-- ⚡ **Token-efficient context.** [Automatic recall](setup/trigger.md) loads relevant notes by default. Switch to manual anytime.
-- 🔁 **Switch agents mid-task.** [Park](PARK.md) failed attempts and the next check together.
-- 🔍 **Trace decisions.** [Check sources](FORMAT.md) and keep proposals separate from approvals.
-- 🔒 **Own your memory system.** No subscription required. [Keep your notes locally](setup/storage.md).
-- 📝 **It’s just Markdown.** No heavy compute or vector database required.
+- 🔁 **Switch agents mid-task.** [Hand off](PARK.md) what failed and what to try next.
+- 🎯 **Stop repeating yourself.** [Automatic recall](setup/trigger.md) loads relevant notes to save tokens. Manual mode is optional.
+- 🧭 **Keep preferences in scope.** Correct a project rule or [withdraw it](.agents/skills/review-memory/SKILL.md) everywhere it applies.
+- 🔎 **Trace decisions.** [Check what changed and why](.agents/skills/memory-history/SKILL.md). A proposal stays a proposal.
+- 📚 **Keep research alongside memories.** [Park a study](PARK.md) without turning it into instructions.
+- 🧹 **Keep notes current.** The [Boy Scout rule](.agents/skills/boy-scout/SKILL.md) asks agents to fix stale guidance as they work.
+- 🔒 **Own your memory.** Keep it locally or in a private repo. No memory subscription required.
+- 📝 **It’s just Markdown.** Read and edit it in any text editor.
+
+## Great for when you need
+
+- Shared memory without running an MCP server
+- Local recall without an embedding model or a database to maintain
+- A plain folder with no mandatory indexing infrastructure
 
 ## Get started
 

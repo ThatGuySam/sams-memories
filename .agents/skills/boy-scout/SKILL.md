@@ -9,6 +9,10 @@ Work within the authorized change. A helpful correction can itself be the cleanu
 
 1. **Before** — Write down the question a future reader will ask. Find the
    current answer and its source. Check scope, authority and date.
+   Before saving, recheck the note and source against what you read. If
+   either changed, preserve independent edits and resolve conflicting claims
+   with the owner before replacing them. A clean Git merge alone cannot
+   settle conflicting decisions.
 2. **Repair one real problem** — Replace a contradicted answer, narrow a
    global rule to its project, restore a missing locator, trim a copied log,
    or merge a duplicate. Search for the old wording and source ID in nearby

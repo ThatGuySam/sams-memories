@@ -26,9 +26,14 @@ and links already improve the note. No unrelated churn. Report what improved.
 
 - [Park a document](PARK.md) with [Sam's Park](.agents/skills/sams-park/SKILL.md).
   For the fictional exercise use only `example/` and `example-docs/`.
+- [Explain a change](.agents/skills/memory-history/SKILL.md)
 - [Remember or correct](.agents/skills/remember/SKILL.md)
 - [Review and withdraw](.agents/skills/review-memory/SKILL.md)
 - [Recover a drifting conversation](.agents/skills/reset-context/SKILL.md)
+
+If the owner opts into wrap-up suggestions, at an explicit session wrap-up
+offer at most one reusable correction from this session. Skip if already
+saved, tentative or sensitive. Ask before saving. No automatic capture.
 
 Stay on the current branch. Check status and diff before changes. Preserve
 unrelated work. Commit only named files when authorized. Confirm destination

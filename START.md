@@ -2,8 +2,7 @@
 
 Guide the user one step at a time. Keep the first reply under 60 words.
 Ask one question per turn, offer at most two concrete options and allow
-“skip”. Use answers already given. Resume an existing setup without resetting
-files, repeating offers or asking for new permissions.
+“skip”. Resume without repeating questions, resetting files or expanding access.
 
 ## Show the payoff
 
@@ -29,6 +28,8 @@ send private paths or queries to the public repo.
 - [ChatGPT](setup/chatgpt.md) including iOS, Chat and Work
 - [Claude](setup/claude.md) including iOS, chat and Cowork
 - [Desktop and CLI](setup/desktop.md) including Codex, Claude Code, OpenCode and Antigravity
+- [Pi](setup/pi.md)
+- [Obsidian](setup/obsidian.md) for browsing and editing
 - [Hermes Agent](setup/hermes.md)
 - [OpenClaw](setup/openclaw.md)
 - [Meta Muse](setup/muse.md)

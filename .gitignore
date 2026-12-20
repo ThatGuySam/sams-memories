@@ -50,3 +50,7 @@ target/
 
 # Long-form studies and handoffs stay private alongside the vault.
 /docs/
+
+# Local Obsidian preferences, caches and deleted files.
+.obsidian/
+.trash/

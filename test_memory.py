@@ -38,6 +38,19 @@ class VaultTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.run_cli("recall", "pickup")
 
+    def test_editor_metadata_is_not_memory(self):
+        before = self.run_cli("index")
+        for name in (".obsidian", ".trash"):
+            folder = self.vault / name
+            folder.mkdir()
+            (folder / "private.md").write_text("Unrelated editor state")
+        self.assertEqual(self.run_cli("index"), before)
+        self.note.write_text(self.note.read_text().replace("Saturday", "Monday"))
+        code, answer = self.run_cli("recall", "pickup", "--scope", "home")
+        self.assertEqual(code, 0)
+        self.assertIn("Monday", answer)
+        self.assertNotIn("Saturday", answer)
+
     def test_recall_never_truncates_or_guesses(self):
         original = self.note.read_text()
         for raw in [original.replace("current", "disputed"),
@@ -124,7 +137,7 @@ class VaultTests(unittest.TestCase):
             for link in re.findall(r"\]\(([^)]+)\)", prose):
                 if not link.startswith("https://"):
                     self.assertTrue((path.parent / link).is_file(), (path, link))
-        for name in ("memories", "setup-memories", "sams-park", "boy-scout", "review-memory", "reset-context", "remember"):
+        for name in ("memories", "setup-memories", "sams-park", "boy-scout", "review-memory", "reset-context", "remember", "memory-history"):
             self.assertTrue((root / ".claude/skills" / name / "SKILL.md").is_file())
 
     def test_parked_studies_do_not_change_recall(self):
