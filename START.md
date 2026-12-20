@@ -28,7 +28,7 @@ send private paths or queries to the public repo.
 
 - [ChatGPT](setup/chatgpt.md) including iOS, Chat and Work
 - [Claude](setup/claude.md) including iOS, chat and Cowork
-- [Desktop and CLI](setup/desktop.md) including Codex, Claude Code and Antigravity
+- [Desktop and CLI](setup/desktop.md) including Codex, Claude Code, OpenCode and Antigravity
 - [Meta Muse](setup/muse.md)
 - [Grok](setup/grok.md) including Bot and Build
 - Other apps can use [manual or automatic instructions](setup/trigger.md).

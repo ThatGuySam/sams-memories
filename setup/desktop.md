@@ -13,6 +13,7 @@ are present and inspect them before granting trust. Use the project scope.
 |---|---|
 | [Claude Code](https://code.claude.com/docs/en/skills) | Run `claude`, then `/memories` with your question. For installation use `/setup-memories`. Check that .claude/skills links resolve. If symlinks were lost, copy only the corresponding reviewed .agents/skills folder to a missing slot with permission. |
 | [Codex](https://developers.openai.com/codex/skills/) | Open the folder in the app or run `codex`. Select `$memories` or `$setup-memories` from .agents/skills. |
+| [OpenCode](https://opencode.ai/docs/skills/) | Run `opencode` in the private folder. Ask it to load the `memories` skill for recall or `setup-memories` for setup. If discovery fails, point it to the corresponding `.agents/skills` file. |
 | [Antigravity](https://antigravity.google/docs/skills/) | Open the folder as the workspace, or start [the CLI](https://antigravity.google/docs/cli/reference/) with `agy` inside it. Ask “Use the memories skill in .agents/skills to find my last decision.” If discovery fails, point to the SKILL.md file directly. |
 | Other editors | Open the same root. Ask the agent to read AGENTS.md and [memories](../.agents/skills/memories/SKILL.md). |
 

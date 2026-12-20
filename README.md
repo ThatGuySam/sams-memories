@@ -4,8 +4,18 @@
   <source media="(prefers-reduced-motion: reduce) and (min-width: 768px)" srcset="assets/handoff.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/handoff-mobile.png">
   <source media="(min-width: 768px)" srcset="assets/handoff.gif">
-  <img src="assets/handoff-mobile.gif" alt="Fictional terminal demo. Asked to use pnpm for every new project, Codex replies “You're right” and offers to update only this repo’s AGENTS.md. In a new repo, Claude Code reads shared memories and starts with the latest pnpm and Oxlint.">
+  <img src="assets/handoff-mobile.gif" alt="A repo-only reminder misses the next project. Shared memory starts it with pnpm and Oxlint.">
 </picture>
+
+## Features
+
+- 💻 **Shared CLI memory.** [Codex, Claude Code, OpenCode and Antigravity](setup/desktop.md) can use one private folder.
+- 🌐 **Web apps.** Reuse decisions in [ChatGPT](setup/chatgpt.md) and [Claude](setup/claude.md) through connected files or attachments.
+- 📱 **Mobile apps.** Resume on your phone with a private project or a [handoff](PARK.md) snapshot.
+- ⚡ **Token-efficient context.** [Enable automatic recall](setup/trigger.md) to load only relevant notes.
+- 🔁 **Switch agents mid-task.** [Park](PARK.md) failed attempts and the next check together.
+- 🔍 **Trace decisions.** [Check sources](FORMAT.md) and keep proposals separate from approvals.
+- 🔒 **Own your Markdown.** [Store it privately](setup/storage.md) and edit it anywhere.
 
 ## Get started
 
@@ -20,7 +30,7 @@ and follow START.md.
 
 ## Bring your preferences with you
 
-Setup offers a preview after your first result. You can also start here.
+Preview saved preferences during setup or anytime.
 
 ```text
 Preview my preferences.
@@ -64,24 +74,21 @@ and show me the result.
 
 ## Keep it private
 
-Use a private folder, restricted Google Drive folder or private GitHub copy.
-Check who has access before saving anything.
+Check folder access before saving.
 
-Git ignores your vault, handoffs and backups by default. Connecting a second agent requires access to the same files.
+Git ignores your vault, handoffs and backups by default.
 
 [Connect another agent](setup/desktop.md) · [Storage options](setup/storage.md) · [Privacy](SECURITY.md)
 
 ## Go further
 
-- [Try the export bug](example-docs/export/README.md) in a disposable folder.
-- [Park research or an unfinished task](PARK.md) for another agent.
+- [Try the export bug](example-docs/export/README.md) locally.
 - [Correct a memory](.agents/skills/remember/SKILL.md) or [retire an outdated answer](.agents/skills/review-memory/SKILL.md).
-- [Check the evidence](FORMAT.md) behind an answer.
-- [See how agents leave notes better](.agents/skills/boy-scout/SKILL.md) after every edit.
+- [Explore the Boy Scout rule](.agents/skills/boy-scout/SKILL.md).
 
 ## Credit
 
 Lauren Tan’s [brainmaxxing](https://github.com/poteto/brainmaxxing) inspired this Markdown system.
-I added [scoped corrections and recall checks](WHY.md) for work across agents and teams.
+I added [scoped corrections and recall checks](WHY.md).
 
 [Sam’s Park](https://github.com/ThatGuySam/skills/tree/main/skills/sams-park) is included.
