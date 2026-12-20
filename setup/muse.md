@@ -1,8 +1,8 @@
 # Meta Muse
 
 In a private conversation ask Muse to describe which files it can read
-and what it can change. Start with the [manual request](trigger.md) and
-one selected snapshot. If it offers [skills](https://www.meta.com/help/superintelligence/2797651547267109/),
+and what it can change. Prefer [automatic recall](trigger.md) in private instructions where available.
+For manual mode or missing controls, use an explicit request and one selected snapshot. If it offers [skills](https://www.meta.com/help/superintelligence/2797651547267109/),
 give it the [memories draft](../.agents/skills/memories/SKILL.md) and
 review how it will apply. Don't assume a slash command.
 

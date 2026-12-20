@@ -1,17 +1,22 @@
-# Claude
+# Claude.ai, Claude Mac and Claude iOS
 
-## iOS and chat
+## Automatic recall by default
 
-Open a private project. Paste the [manual request or scoped rule](trigger.md)
-in chat or project instructions respectively. If project editing is absent,
-use the same project on the web to configure it. A profile preference
-applies broadly. Ask before using it. Attach only selected approved files
-for a snapshot. If the app can't update the original, hand back an unsaved
-draft. [Personalization](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features)
+Open a private project and [connect your approved notes](storage.md)
+or add selected files as snapshots. In project instructions, append
+the [automatic recall rule](trigger.md) with approval. Preserve existing
+instructions. On iOS, configure the same project on Claude.ai if editing
+is unavailable. On Mac, use the project in Claude Desktop or the approved
+folder in Cowork. [Account instructions](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features)
+apply more broadly. Ask first.
 
-## Web and desktop skills
+In a fresh chat, ask about a saved decision without naming memory.
+Check the file and date. If Claude can't update the original, return
+an unsaved draft.
 
-Where enabled, check Settings → Capabilities for file creation and code
+## Manual mode
+
+Follow the [opt-out steps](trigger.md). Where enabled, check Settings → Capabilities for file creation and code
 execution. In Customize → Skills add a personal skill. For ZIP upload,
 package only a folder named `memories` containing [SKILL.md](../.agents/skills/memories/SKILL.md).
 From an unzipped starter on a computer with zip, run

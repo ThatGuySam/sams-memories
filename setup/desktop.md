@@ -1,29 +1,37 @@
-# Connect another agent
+# Desktop, CLI and Codex iOS
 
-Offer this when the user mentions a second app. Name one target and the
-private folder it would see. Get permission before launching anything,
-editing settings or sharing data with another provider. Reuse the existing
-folder. Never clone the public starter over it. If this chat can't operate
-the computer, give just the relevant step below.
+## Automatic recall by default
 
-Open a terminal in the approved private copy. Check that the skill files
-are present and inspect them before granting trust. Use the project scope.
+Open the [approved private folder](storage.md). Its [AGENTS.md](../AGENTS.md)
+already includes automatic recall. Inspect existing rules and confirm the
+agent actually loads them. If needed, add the [recall rule](trigger.md)
+to private workspace instructions with approval. Never put private paths in
+a public repo. For another workspace, grant access to the same private
+copy separately and scope the rule to that workspace.
 
-| Agent | In that folder |
+| App | Start in the private copy |
 |---|---|
-| [Claude Code](https://code.claude.com/docs/en/skills) | Run `claude`, then `/memories` with your question. For installation use `/setup-memories`. Check that .claude/skills links resolve. If symlinks were lost, copy only the corresponding reviewed .agents/skills folder to a missing slot with permission. |
-| [Codex](https://developers.openai.com/codex/skills/) | Open the folder in the app or run `codex`. Select `$memories` or `$setup-memories` from .agents/skills. |
-| [OpenCode](https://opencode.ai/docs/skills/) | Run `opencode` in the private folder. Ask it to load the `memories` skill for recall or `setup-memories` for setup. If discovery fails, point it to the corresponding `.agents/skills` file. |
-| [Antigravity](https://antigravity.google/docs/skills/) | Open the folder as the workspace, or start [the CLI](https://antigravity.google/docs/cli/reference/) with `agy` inside it. Ask “Use the memories skill in .agents/skills to find my last decision.” If discovery fails, point to the SKILL.md file directly. |
-| [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions) | Open the private folder in Copilot CLI. Ask it to read AGENTS.md and use the [memories skill](../.agents/skills/memories/SKILL.md). |
+| [Codex CLI and Codex Mac](https://developers.openai.com/codex/skills/) | Run `codex` or open the folder in the app. Check the active project instructions. |
+| [Claude Code CLI](https://code.claude.com/docs/en/skills) | Run `claude`. Check that CLAUDE.md imports AGENTS.md and the .claude/skills links resolve. |
+| [OpenCode](https://opencode.ai/docs/rules/) | Run `opencode` at the root. Check AGENTS.md discovery. |
+| [Antigravity CLI](https://antigravity.google/docs/skills/) | Start `agy` in the folder. Check the workspace rules. |
+| [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions) | Open the folder in Copilot CLI and check AGENTS.md. |
 | [Grok Build or Cursor](grok-build.md) | Choose editor or CLI. |
-| Other editors | Open the same root. Ask the agent to read AGENTS.md and [memories](../.agents/skills/memories/SKILL.md). |
 
-If already installed and authorized, configure the selected app yourself.
-Check for a conflicting skill first. Don't replace one silently. Avoid
-machine-wide access. If a command is missing, offer the manual route.
+## Codex iOS
 
-On another device use a reviewed private sync or transfer. Confirm the
-current revision and membership first. See [storage limits](storage.md).
-Ask the second app a question without the answer. Compare file, date and
-source with the first. Report any stale copy. Return to [setup](../START.md).
+Configure the desktop project first. With approval, connect the same
+account through [ChatGPT Remote](https://openai.com/index/work-with-codex-from-anywhere/).
+Open the connected project on your phone. Check which host reads the files.
+If unavailable, use [ChatGPT iOS](chatgpt.md) with a selected snapshot.
+
+## Manual mode
+
+Follow the [opt-out steps](trigger.md) in the active private workspace.
+If editing shared AGENTS.md would affect others, use a private override
+or separate copy. Choose `$memories` in Codex or `/memories` in Claude
+Code when listed. Else select [memories](../.agents/skills/memories/SKILL.md)
+by name or say “Use memories”.
+
+Verify in a fresh session. Compare the note, date and source across agents.
+Return to [setup](../START.md).

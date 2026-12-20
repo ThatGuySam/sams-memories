@@ -32,7 +32,10 @@ send private paths or queries to the public repo.
 - [Meta Muse](setup/muse.md)
 - [Grok Build or Cursor](setup/grok-build.md) including the editor, Agents Window and CLI
 - [Grok and Grok Bot](setup/grok.md) including web and mobile
-- Other apps can use [manual or automatic instructions](setup/trigger.md).
+- Other apps use the [recall instructions](setup/trigger.md).
+
+Default to [automatic recall](setup/trigger.md). Explain scope, offer manual
+mode and honor opt-outs. Never widen access for automation.
 
 ## Prove it works
 
@@ -57,7 +60,7 @@ send private paths or queries to the public repo.
    evidence, and local or synced status. Give one fresh-chat test that omits
    the answer, e.g. “How should you format my weekly update? Cite the file.”
    A correct guess without a file proves nothing. Report pending verification
-   until a fresh reader succeeds.
+   until a fresh reader succeeds. Test manual mode with and without the trigger.
 5. After the first useful result in each new setup, offer an import once.
    Explain the benefit even if you don't know what the app remembers.
    “I recommend starting with preferences you’ve already taught this app. Want to

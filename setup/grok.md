@@ -1,11 +1,28 @@
-# Grok
+# Grok.com and Grok Bot
 
-- **[Web, mobile and voice](https://docs.grok.com/grok/overview)** — Start
-  in a private chat. Say “Use memories” with the [manual instructions](trigger.md)
-  and provide a selected file if supported. In voice, switch to text to check
-  citations. Use the scoped rule only where private instructions are available.
-  For Business or Enterprise check the [workspace](https://docs.grok.com/grok/user-guide)
-  and [connector permissions](https://docs.grok.com/grok/connectors) first.
+## Automatic recall by default
+
+[Connect the approved notes](storage.md) only with permission. Check the
+[workspace](https://docs.grok.com/grok/user-guide) and
+[connector permissions](https://docs.grok.com/grok/connectors).
+
+- **[Grok.com](https://docs.grok.com/grok/overview)** — In a private
+  project, append the [automatic recall rule](trigger.md) to persistent
+  instructions if available. Avoid changing global settings.
+- **[Grok Bot](https://docs.grok.com/grok-bot/bots)** — Confirm who can
+  use the Bot. For a private Bot, ask it to remember the scoped recall
+  rule with approval. Keep the notes themselves out of its instructions.
+
+Test a saved preference in a fresh conversation without a trigger.
+Check the cited file and date. If persistent instructions or live access
+are missing, explain the limit and offer manual lookup.
+
+## Manual mode
+
+Follow the [opt-out steps](trigger.md). For Grok Bot, remove the saved
+recall rule too. In a private chat say “Use memories” and provide a
+selected file if needed.
+
 - **[Grok Bot](https://docs.grok.com/grok-bot/skills-routines-and-automations)** —
   With approval, ask the Bot to create a private skill named memories from
   the [draft](../.agents/skills/memories/SKILL.md). Keep notes out of the skill.

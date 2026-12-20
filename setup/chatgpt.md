@@ -1,32 +1,37 @@
-# ChatGPT
+# ChatGPT.com and ChatGPT iOS
 
-## iPhone or iPad
+## Automatic recall with custom instructions
 
-Start in a private project. For manual recall paste “Use memories” with the
-question and attach only the approved files needed for the task. For automatic
-recall prefer project instructions. If you want an account-wide rule, go to
-Settings → Customize ChatGPT, enable customization and append the scoped
-[trigger](trigger.md). If Skills or project editing is missing, set it up
-on the web in the same account and workspace, then test on the phone.
-[Custom instructions](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions)
+1. [Connect the approved private notes](storage.md) or add selected files
+   to a private project. Include the access policy and relevant source entries.
+   Attachments are snapshots. The [GitHub app](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
+   can only read files available in the authorized repository.
+2. Copy the [automatic recall rule](trigger.md) into custom instructions.
+   Preserve existing text. Choose the narrowest scope that fits.
+   - **Private project** — Open ⋯ → Project settings → Instructions.
+     [Project instructions](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+     override account defaults. Use the [project version](../CHATGPT-PROJECT-INSTRUCTIONS.md)
+     here if you want the full workflow.
+   - **ChatGPT.com** — Settings → Personalization → Custom instructions →
+     ChatGPT. Enable customization if prompted. This affects other chats,
+     so keep the project boundary and get approval first.
+   - **iOS** — Settings → Customize ChatGPT → Custom Instructions. If
+     controls are missing, configure the same account on the web.
+     [OpenAI instructions](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions)
+3. Start a new chat in that project. Ask about a saved preference without
+   mentioning memory. Check the cited file and date. If retrieval needs
+   an explicit app selection, explain that limitation.
 
-## Web or desktop
+## Manual mode
 
-Open the private project and add [project instructions](../CHATGPT-PROJECT-INSTRUCTIONS.md).
-Global customization is under Settings → Personalization. Where [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
-is available, choose Add → Create with chat and provide the [draft](../.agents/skills/memories/SKILL.md).
-Keep it personal. Invoke it by name. Skip installation if unavailable.
+Follow the [opt-out steps](trigger.md). Where [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+is available, create a personal memories skill from the
+[draft](../.agents/skills/memories/SKILL.md). Select it explicitly or say
+“Use memories” with your question.
 
 ## Chat and Work
 
-- In Chat start with a single selected note and its access policy and source
-  entry. For live lookup, if authorized, connect [GitHub](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
-  from settings under Plugins or Apps, selecting only the private repo.
-  Check a known file. GitHub can't see ignored local files. Attachments
-  are snapshots. Offer an unsaved patch when there is no writer.
-- In Work choose the approved folder or workspace if offered. Verify the
-  actual path and write tool before editing. A sandbox download still needs
-  saving to the private folder. Reopen there. If [Chat and Work are combined](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt),
-  follow the available tools in this conversation.
-
-Return to [setup](../START.md) for the test and optional backup.
+In Chat, verify the reader can open a known file. In Work, check the
+actual folder and write permissions. If there's no writer, return an
+unsaved draft. A sandbox download needs saving and reopening in the
+private folder. Return to [setup](../START.md).

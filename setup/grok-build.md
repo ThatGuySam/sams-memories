@@ -9,7 +9,19 @@ Open the approved private copy as the workspace. For first setup use
 recall use [memories](../.agents/skills/memories/SKILL.md). If already in
 START.md, continue setup here without restarting the installer.
 
-## Editor or Agents Window
+## Automatic recall by default
+
+Check whether the workspace loads [AGENTS.md](../AGENTS.md). If needed,
+append the [automatic recall rule](trigger.md) with permission to the
+private project's always-on rules. Test a saved preference without naming
+the skill. Check the source and date.
+
+## Manual mode
+
+Follow the [opt-out steps](trigger.md) before selecting a skill below.
+Use only a listed trigger or say “Use memories”.
+
+### Editor or Agents Window
 
 Check the [editor skill locations](https://docs.grok.com/build/agents-window/skills).
 Look for the bundled skill in the project skill picker. Current versions
@@ -18,7 +30,7 @@ misses it, point the agent to the linked SKILL.md directly. For persistent
 discovery, offer to copy only the reviewed skill into the matching
 `.cursor/skills/` subfolder with permission. Never overwrite a skill.
 
-## Grok Build CLI
+### Grok Build CLI
 
 Check [CLI skill discovery](https://docs.grok.com/build/features/skills-plugins-marketplaces).
 In the private root, inspect `/skills` for an existing match. If missing,

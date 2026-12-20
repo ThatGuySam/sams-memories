@@ -1,11 +1,16 @@
 # Sam's Memories
 
 For explicit installation of Sam's Memories or a second memory device follow [START.md](START.md).
+In an approved private copy, automatically recall relevant preferences,
+decisions and handoffs using [memories](.agents/skills/memories/SKILL.md).
+Skip unrelated requests. In manual mode, skip all lookups unless the user
+explicitly invokes memories or says “Use memories”. This overrides the
+default lookup below. See [recall settings](setup/trigger.md).
+
 In a configured vault, “Set up this repo” means project setup. Check the
 project’s saved setup preferences and current files first. If they conflict,
 ask before acting. Never infer permission to install or run untrusted code.
-For backups follow [IMPORT.md](IMPORT.md). For everyday requests use
-[memories](.agents/skills/memories/SKILL.md).
+For backups follow [IMPORT.md](IMPORT.md).
 
 Read [PROJECT.md](PROJECT.md) for template development. For memory work start
 with [MEMORY.md](MEMORY.md). Use the owner's designated private copy. Example
