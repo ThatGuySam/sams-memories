@@ -77,3 +77,5 @@ All interface links now open setup guides. Automatic recall is scoped to approve
 Hermes Agent and OpenClaw now have private setup routes. The new-project demo installs pnpm with npm first. Verify both clients in fresh private sessions before claiming native recall.
 
 Added Pi, Obsidian editing and opt-in wrap-up guidance. Exercise history only on approved tracked notes. Next verify Pi discovery and human edits in native apps.
+
+The 1280×640 social card is in assets/social-preview.png. Render its SVG source with rsvg-convert using Liberation Sans and JetBrains Mono NF. The default GitHub card was still active before publication. Upload the PNG in Settings → Social preview and verify usesCustomOpenGraphImage before announcing it.
