@@ -1,19 +1,18 @@
 # Sam's Memories
 
-![Illustrated demo. Codex saves the picnic plan. Claude Code changes my job from cups to ice. Grok confirms Jo has cups, Antigravity drafts a reminder, and Grok Bot tells me at the store to buy just ice.](assets/picnic.gif)
+![Terminal replay. Claude Code saves a failed timeout experiment. Codex reads the handoff and fixes pagination. All 1,247 invoices export.](assets/handoff.gif)
 
-**Change the plan in one chat. Get the right answer in another.**
-This illustrated demo assumes each agent can read the same up-to-date private note.
+**Switch agents mid-bug without explaining everything again.**
 
-This is a Markdown starter for personal or team memory. You can read every
-note, change agents, and check what the next conversation will find.
-It runs without an account, database, background process or model API.
+Claude Code parked the failed fix. A fresh Codex session got just
+“Pick up the export bug. Fix it.” Both could read the same Markdown file.
+[Replay the fictional bug](example-docs/export/README.md) or
+[read the handoff](example-docs/export/docs/handoffs/export.md).
+The GIF condenses real runs with waits and runner options omitted.
 
 ## Get started
 
-Paste this into the AI app you already use. You can try it on your phone
-without GitHub. For lasting memory, give it a **separate private copy**.
-You don't need to put anything in your other projects.
+Paste this into your usual agent. Keep your notes in a **separate private copy**.
 
 ```text
 Set up Sam's Memories with me. Read https://raw.githubusercontent.com/ThatGuySam/sams-memories/main/START.md and follow the route for this app. Show me a result before asking for account access.
@@ -33,32 +32,31 @@ Setup offers this once. You can skip it and come back anytime.
 Help me back up what this app remembers. Read https://raw.githubusercontent.com/ThatGuySam/sams-memories/main/IMPORT.md and show me what's available before saving anything.
 ```
 
-## Try one of these
+## Try these across two sessions
 
-**Recover a decision**
+**Before you hit a limit**
 
 ```text
-What did we decide about [topic]? Show me what changed and cite the original note.
+Park this investigation for a fresh agent. Save the exact repro, what failed and why, the files I changed, and the cheapest test left. Reopen the handoff and give me its path.
 ```
 
-**Pick up where you left off**
+**In the next agent**
 
 ```text
-Resume [project] from my last handoff. What's the first thing I can do in ten minutes?
+Read [handoff path]. Check the current diff against it. What can we skip? Run the next safe local test and show me what it proves. Leave my edits intact.
 ```
 
-**Stop repeating yourself**
+**Before you ship a draft**
 
 ```text
-Remember that I prefer three bullets for weekly updates only. Show me what that replaces and use it to draft my next update.
+Compare this draft with the last approved decision in my notes. Flag anything we only discussed but wrote as settled. Quote the evidence and suggest the smallest correction.
 ```
 
 ## Check the connection
 
-In a new chat ask for the saved preference without giving away the answer.
-Ask for the note path and evidence. If the agent only produced a draft,
-save it in your private copy first. [Connect another agent](setup/desktop.md)
-to the same files.
+Ask a fresh agent which approach failed and where it found that evidence.
+If the first agent only drafted a handoff, save it privately first.
+[Connect another agent](setup/desktop.md) to the same files.
 
 **Your vault is ignored by Git by default.** To share it with another agent
 on this machine, point that agent at the same folder and policy. For a team,

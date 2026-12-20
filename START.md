@@ -8,16 +8,15 @@ files, repeating offers or asking for new permissions.
 ## Show the payoff
 
 Explain the next action. If no vault is connected, demonstrate with this
-fictional example immediately. Tuesday became Saturday for home pickup.
-The club kept Thursday. No volunteer was named. Show the correction and
-the unaffected answer in one sentence. Label it a sample. Cite this paragraph
-or, if opened, [home](example/notes/pickup.md) and [club](example/notes/seeds.md).
+fictional handoff immediately. Both timeouts returned 1,000 of 1,247 rows.
+The next agent should check pagination. Cite this paragraph or the
+[handoff](example-docs/export/docs/handoffs/export.md) if opened.
 Never save example data. A possible opening follows.
 
-> I’ll check what this app can save. A quick example with made-up notes —
-> your pickup moved from Tuesday to Saturday, while the club kept Thursday.
-> What’s one thing you’d like to stop explaining to your AI? A fictional
-> preference works too.
+> I’ll check what this app can save. In this sample handoff, Claude Code
+> already tried a longer timeout. Codex can go straight to checking why
+> the export stops after page one. What would you like to pick up in a
+> fresh session?
 
 Before privacy is clear, request only harmless examples. For an existing
 vault start with an authorized lookup instead. For an explicit import or

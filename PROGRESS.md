@@ -33,3 +33,9 @@ GitHub after publication. No app sessions or private notes appear in it.
 Added one read-only command for a known scope and topic. Verified 15 public
 tests and 32 synthetic lookups across two record orders. Keep longer notes
 intact for review. Next test fuzzy discovery separately from exact lookup.
+
+## Terminal handoff
+
+Replaced the picnic illustration with a replay of a real two-agent run on
+a synthetic export. Verified both timeouts before and after the fix.
+Next check whether a new reader can repeat the switch from the example.
