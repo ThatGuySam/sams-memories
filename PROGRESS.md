@@ -47,3 +47,7 @@ The fictional terminal loop now opens on the saved package manager preference. C
 Verified the published three-scene preview. Setup now routes storage choices
 and offers an optional preview. A fresh project request exposed an installer
 misroute, now corrected. All 15 tests passed. Check prompt wrapping on GitHub.
+
+GitHub rendered all five prompts without overflow at 320, 390 and 430 CSS
+pixels in mobile Chromium. Scoped updates to relevant decisions after a
+launch draft included an unrelated handoff. Next check on native iOS.
