@@ -2,14 +2,6 @@
 
 ![Terminal replay. Claude Code saves a failed timeout experiment. Codex reads the handoff and fixes pagination. All 1,247 invoices export.](assets/handoff.gif)
 
-**Switch agents mid-bug without explaining everything again.**
-
-Claude Code parked the failed fix. A fresh Codex session got just
-“Pick up the export bug. Fix it.” Both could read the same Markdown file.
-[Replay the fictional bug](example-docs/export/README.md) or
-[read the handoff](example-docs/export/docs/handoffs/export.md).
-The GIF condenses real runs with waits and runner options omitted.
-
 ## Get started
 
 Paste this into your usual agent. Keep your notes in a **separate private copy**.

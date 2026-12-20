@@ -39,3 +39,5 @@ intact for review. Next test fuzzy discovery separately from exact lookup.
 Replaced the picnic illustration with a replay of a real two-agent run on
 a synthetic export. Verified both timeouts before and after the fix.
 Next check whether a new reader can repeat the switch from the example.
+
+Removed the caption so setup follows the GIF directly. The [terminal exercise](example-docs/export/README.md) remains available.
