@@ -73,3 +73,5 @@ Separated the interface list from Features. Check the rendered list and web dest
 Added Grok Bot and Grok Build routing, including Cursor fallback. Verify discovery in installed apps when available.
 
 All interface links now open setup guides. Automatic recall is scoped to approved sources. Test fresh chats with and without the manual trigger on each client.
+
+Hermes Agent and OpenClaw now have private setup routes. The new-project demo installs pnpm with npm first. Verify both clients in fresh private sessions before claiming native recall.

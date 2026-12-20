@@ -16,6 +16,8 @@ Shared memory for any app, website or CLI that can access GitHub.
 - 💻 [OpenCode](setup/desktop.md)
 - 💻 [Antigravity CLI](setup/desktop.md)
 - 💻 [GitHub Copilot CLI](setup/desktop.md)
+- 🪽 [Hermes Agent](setup/hermes.md)
+- 🦞 [OpenClaw](setup/openclaw.md)
 - 🛠️ [Grok Build (formerly Cursor)](setup/grok-build.md)
 - 🖥️ [Codex Mac](setup/desktop.md)
 - 🖥️ [Claude Mac](setup/claude.md)

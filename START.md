@@ -20,7 +20,7 @@ second-device request go directly to that step, preserving privacy checks.
 
 ## Choose the route silently
 
-Use observable app, mode and device details. If unclear ask which app
+Check the app, mode and device. If unclear ask which app
 they're using. Read only its guide. Resolve relative files from the starter
 root in the approved copy or https://raw.githubusercontent.com/ThatGuySam/sams-memories/main/
 for public instructions only. If blocked, ask for the specific file. Never
@@ -29,6 +29,8 @@ send private paths or queries to the public repo.
 - [ChatGPT](setup/chatgpt.md) including iOS, Chat and Work
 - [Claude](setup/claude.md) including iOS, chat and Cowork
 - [Desktop and CLI](setup/desktop.md) including Codex, Claude Code, OpenCode and Antigravity
+- [Hermes Agent](setup/hermes.md)
+- [OpenClaw](setup/openclaw.md)
 - [Meta Muse](setup/muse.md)
 - [Grok Build or Cursor](setup/grok-build.md) including the editor, Agents Window and CLI
 - [Grok and Grok Bot](setup/grok.md) including web and mobile
