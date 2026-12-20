@@ -1,4 +1,4 @@
-# Sam's Memories
+# ![Sam’s Memories — Switch agents. Keep context.](assets/social-preview.png)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (min-width: 768px)" srcset="assets/handoff.png">

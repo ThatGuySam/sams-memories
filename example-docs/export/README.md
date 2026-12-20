@@ -1,4 +1,4 @@
-# What a diff leaves out
+# <img src="../../assets/icon-64.png" width="32" height="32" alt=""> What a diff leaves out
 
 You tried a longer timeout, saw the same failure and reverted the change.
 How would a new session know? Give it [one handoff](docs/handoffs/export.md).
