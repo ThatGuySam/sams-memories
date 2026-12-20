@@ -13,9 +13,9 @@ Paste this into your agent.
 
 ```text
 Set up private memories.
-Follow START.md on GitHub
-in ThatGuySam/sams-memories.
-Guide me if you get stuck.
+On GitHub, open the repo
+ThatGuySam/sams-memories
+and follow START.md.
 ```
 
 ## Bring your preferences with you
@@ -23,11 +23,12 @@ Guide me if you get stuck.
 Setup offers a preview after your first result. You can also start here.
 
 ```text
-Preview my preferences.
-Follow IMPORT.md on GitHub
-in ThatGuySam/sams-memories.
-Ask before reading or saving
-anything private.
+Preview saved preferences.
+On GitHub, open the repo
+ThatGuySam/sams-memories
+and follow IMPORT.md.
+Ask before you read or
+save my private data.
 ```
 
 ## Try it
@@ -37,8 +38,8 @@ anything private.
 ```text
 Save my last correction
 for this project only.
-What will change next time?
-Show me where you saved it.
+Show me the new rule and
+where you saved it.
 ```
 
 ### Keep proposals out of the release notes
@@ -46,7 +47,7 @@ Show me where you saved it.
 ```text
 Write my release notes
 in my usual style.
-Include approved changes.
+Use only approved changes.
 List proposals separately.
 ```
 
@@ -55,10 +56,10 @@ List proposals separately.
 ```text
 Find this project’s latest
 handoff in my memories.
-Check what changed.
-Skip fixes we already tried.
+Check what changed and
+skip fixes we tried.
 Run the next safe check
-locally and show the result.
+and show me the result.
 ```
 
 ## Keep it private

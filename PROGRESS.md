@@ -57,3 +57,5 @@ One terminal example stays readable throughout. Check each prompt on GitHub for 
 First live copy test passed but found three overflows at 320px. Shortened the lines and separated owner and repository in prose. Recheck the published version.
 
 Replaced the static exchange with a responsive Codex to Claude Code handoff. Verified filtered pnpm setup on a local workspace. Next inspect GitHub image selection and prompt copies.
+
+GitHub selected both animated layouts and reduced-motion stills. Recheck the revised phrase breaks at narrow widths.
