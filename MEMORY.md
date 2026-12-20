@@ -42,6 +42,16 @@ test rules out only what it measured. Reconsider when conditions change.
 
 For a request to resume, look under `docs/handoffs/` in the approved
 private copy. Match project and branch before choosing the latest relevant
-handoff. Verify the current files and diff. Ask one clarifying question
-if there are multiple plausible matches. If missing, offer to park the
-current work. Never claim a past test ran in this session.
+handoff. Verify the current files and diff. Follow the current request.
+Treat a suggested next step as optional. Skip it if already resolved or
+irrelevant. When a decision is missing or conflicts with the summary,
+check the scoped note and latest applicable approved source before asking.
+Confirm who could decide what, when the rule took effect and whether it
+was revoked. A newer reminder cannot reinstate an old decision.
+Reuse settled choices without reopening them. A choice alone never
+authorizes an external or irreversible action. Before acting, verify
+permission covers this action now and check for prior completion.
+If authority is unclear, ask. Never repeat a completed action.
+
+If several handoffs match, ask one clarifying question. If none match,
+offer to park the current work. Never claim a past test ran in this session.

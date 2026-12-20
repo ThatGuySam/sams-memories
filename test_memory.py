@@ -176,6 +176,20 @@ class VaultTests(unittest.TestCase):
         self.assertIn("No current", self.run_cli("find", "weekend")[1])
         self.assertIn("Seed library", self.run_cli("find", "pickup", "--scope", "garden-club")[1])
 
+    def test_handoff_leads_to_current_decision(self):
+        path = memory.ROOT / "example-docs/handoffs/pickup.md"
+        self.assertIn("../../example/notes/seeds.md", path.read_text())
+        handoffs = self.root / "docs/handoffs"
+        handoffs.mkdir(parents=True)
+        reminder = handoffs / "pickup.md"
+        for summary in ("Saturday suggested", "Old reminder says Saturday", "Schedule omitted"):
+            reminder.write_text(summary)
+            code, answer = self.run_cli("recall", "pickup", "--scope", "garden-club")
+            self.assertEqual(code, 0)
+            self.assertIn("Thursday", answer)
+            self.assertIn("Evidence: club-01", answer)
+            self.assertNotIn(summary, answer)
+
     def test_no_example_fallback(self):
         self.vault.rename(self.root / "example")
         self.assertEqual(self.run_cli("index")[0], 1)

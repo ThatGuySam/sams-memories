@@ -54,7 +54,7 @@ As of YYYY-MM-DD, here's what works and what remains open.
 Record only missing decisions, constraints and ruled-out ideas with evidence.
 
 ## Next
-Start with one reversible check and say what would count as success.
+Only for a blocker, name one reversible check and what would resolve it.
 ```
 
 Record completed external actions with safe receipts so nobody repeats them.

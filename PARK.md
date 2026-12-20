@@ -3,7 +3,7 @@
 Ask an agent with write access to your private copy.
 
 > Use $sams-park to file this research under docs/research. Find an existing
-> study first. Index it by the question it answers, show me the next check
+> study first. Index it by the question it answers, flag any open question
 > and leave my standing preferences alone.
 
 The starter includes [Sam's Park](.agents/skills/sams-park/SKILL.md). Its
@@ -35,7 +35,12 @@ from yours.
    date, evidence, limits and what would change the conclusion. Add one link
    under that question in `docs/research/README.md`. Keep dated observations
    intact. Link follow-ups to earlier studies.
-3. Use one handoff per topic. Split bugs by affected item and symptom. Link to the study and name one next check.
+3. Use one handoff per topic. Split bugs by affected item and symptom. Link to the study.
+   Include a next check only when a specific uncertainty blocks the work.
+   Say what it resolves. Omit it for settled work and completed exceptions.
+   When replacing a handoff, carry forward links to applicable decisions.
+   If no durable record exists, preserve the decision, reason, authority,
+   scope and source when known. Keep open issues separate. Never invent a link.
    Update it in place. Separate prior evidence from the current task.
    For a failed test, keep the target, revision, exact settings, observed
    result and when to retry. Distinguish a proposed fix from a verified one.

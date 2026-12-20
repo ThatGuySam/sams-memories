@@ -10,7 +10,7 @@ drops out, pause and compare the latest user request with the current artifact.
 Check for a changed file or missing permission before blaming conversation length.
 
 - When a productive chat is getting long, request a short summary focused
-  on the active constraints, decisions, changed files and next check. Drop
+  on the active constraints, decisions, changed files and any blocker. Drop
   old tool output. Compare the summary with the owner's words before reuse.
 - Try one focused correction with a real check. If the same mistake returns,
   stop repeating it. Rewind to the last reliable point or start a fresh chat.
@@ -28,7 +28,8 @@ Actions already taken and their receipts
 Prior evidence (scope and date), test settings, result and when to reconsider
 Current task and open questions
 Approval (granted, outstanding or unknown) and deciding authority
-Next reversible check and expected result
+Current decision sources and any changes in authority
+Only for a blocker, one reversible check and expected result
 ```
 
 In the new chat, ask the agent to state the goal and independently check that

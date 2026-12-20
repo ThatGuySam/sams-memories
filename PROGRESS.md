@@ -90,3 +90,8 @@ with the owner's approved copy.
 Park now keeps a speaker's uncertainty through successive handoffs. Check
 that a reported guess, an observed date and positive feedback stay distinct
 from evidence of a decision. Template verification passed.
+
+Handoffs keep decision sources and omit checks for settled work. Resume
+verifies current authority before acting. The fictional pickup handoff
+links to its standing rule. All 18 tests passed. Next check whether an
+agent restores omitted decisions across repeated handoff replacements.

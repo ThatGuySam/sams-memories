@@ -24,7 +24,9 @@ Work within the authorized change. A helpful correction can itself be the cleanu
    handoff for review. Rewrite shared policy only with authorization. Avoid cosmetic edits.
 3. **Keep the next prompt small** — Preserve the decision, its reason, a
    pointer to evidence and any open question. Move task state out of durable
-   notes. If an agent repeats a rejected answer, use
+   notes. On handoff updates, compare the replacement with the current
+   decision source. Restore missing constraints and drop resolved follow-ups.
+   If an agent repeats a rejected answer, use
    [reset-context](../reset-context/SKILL.md) before adding more instructions.
 4. **After** — Run `python3 memory.py check` and repeat the original lookup.
    Verify the right answer appears and the obsolete one doesn't. Check a
