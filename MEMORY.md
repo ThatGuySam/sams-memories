@@ -33,8 +33,12 @@ Exclude retired, disputed, overdue or unsupported claims from ordinary recall.
 Read them only for an authorized historical or maintenance question.
 Do not put vault text in outgoing messages without permission.
 
-For an update, use only decisions and work explicitly connected to its topic.
-Do not include unrelated handoffs just because they are open in the same project.
+Use only work explicitly connected to the current request. Exclude unrelated
+handoffs even within the same project. Label context “Prior evidence
+(scope and date)” and put “Current task” on its own line. Match the affected
+item, version and symptoms before using an old diagnosis. If still unclear
+after checking, leave it out and state the open question. A failed
+test rules out only what it measured. Reconsider when conditions change.
 
 For a request to resume, look under `docs/handoffs/` in the approved
 private copy. Match project and branch before choosing the latest relevant

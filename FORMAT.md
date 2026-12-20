@@ -19,7 +19,7 @@ old-01 | withheld | withdrawn by owner
 
 **notes/** holds one Markdown file per subject. Use lowercase letters, digits
 and single hyphens for names, topics, scopes and IDs. Leave a blank line
-between the seven fields and the answer. Use plain text in this exact shape.
+between the header fields and the answer. Use plain text in this exact shape.
 
 ```md
 # Saturday vegetable box
@@ -36,6 +36,13 @@ Pick up the vegetable box on Saturday mornings.
 
 - Give each scope and topic pair one current answer. Other statuses are
   `retired` and `disputed`. Keep unrelated audiences in separate vaults.
+- When two names mean the same thing, optionally add a line such as
+  `Aliases: collection box-pickup` in the header. Use space-separated topic
+  keys. Exact recall accepts each one. A current name or alias belongs to
+  only one note per scope. Check meaning manually before declaring aliases.
+  Disputed names block overlapping current notes until resolved. Retired
+  names may be reused after checking the replacement and its evidence.
+  Older readers require seven fields, so update them before adding aliases.
 - Choose `stated` for a direct statement, `verified` for a checked artifact,
   or `inferred` for a revisable interpretation. Name the observation supporting
   an inference and what would disprove it. Never act on a guess as permission.

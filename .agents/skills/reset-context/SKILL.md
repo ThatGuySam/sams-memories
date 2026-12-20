@@ -25,7 +25,9 @@ Check for a changed file or missing permission before blaming conversation lengt
 Goal and current constraints in the owner's words
 Last verified state and where to inspect it
 Actions already taken and their receipts
-Open question or ruled-out approach with evidence
+Prior evidence (scope and date), test settings, result and when to reconsider
+Current task and open questions
+Approval (granted, outstanding or unknown) and deciding authority
 Next reversible check and expected result
 ```
 

@@ -10,6 +10,10 @@ SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 FIELDS = ("Scope", "Topic", "Kind", "Status", "Checked", "Review", "Evidence")
 
 
+def topics(fields):
+    return [fields["Topic"], *fields.get("Aliases", "").split()]
+
+
 def inspect_vault(root, today):
     problems, reminders, notes, sources = [], [], {}, {}
     if root.is_symlink():
@@ -37,7 +41,7 @@ def inspect_vault(root, today):
             problems.append(f"sources.md line {number} invalid or duplicate")
         else:
             sources[key] = state
-    active = {}
+    active, disputed = {}, {}
     for path in sorted(directory.iterdir()):
         if path.name == ".gitkeep":
             continue
@@ -54,20 +58,26 @@ def inspect_vault(root, today):
             name, _, value = line.partition(": ")
             fields[name] = value.strip()
         if (not header.startswith("# ") or not lines[0][2:].strip() or not body.strip()
-                or len(lines) != len(FIELDS) + 1 or set(fields) != set(FIELDS)
+                or len(lines) != len(fields) + 1 or set(fields) - {"Aliases"} != set(FIELDS)
                 or not all(fields.values())):
-            problems.append(f"{key} expected a title, seven fields, blank line and claim")
+            problems.append(f"{key} expected a title, required fields, blank line and claim")
             continue
         if (fields["Kind"] not in {"stated", "verified", "inferred"}
                 or fields["Status"] not in {"current", "retired", "disputed"}
-                or any(not re.fullmatch(SLUG, fields[f]) for f in ("Scope", "Topic"))):
-            problems.append(f"{key} invalid kind, status, scope or topic")
+                or not re.fullmatch(SLUG, fields["Scope"])
+                or any(not re.fullmatch(SLUG, name) for name in topics(fields))
+                or len(set(topics(fields))) != len(topics(fields))):
+            problems.append(f"{key} invalid kind, status, scope, topic or aliases")
         current = fields["Status"] == "current"
+        if fields["Status"] == "disputed":
+            for name in topics(fields):
+                disputed[fields["Scope"], name] = key
         if current:
-            subject = fields["Scope"], fields["Topic"]
-            if subject in active:
-                problems.append(f"{key} conflicts with {active[subject]} in the same scope")
-            active[subject] = key
+            for name in topics(fields):
+                subject = fields["Scope"], name
+                if subject in active:
+                    problems.append(f"{key} conflicts with {active[subject]} at {subject[0]}/{name}")
+                active[subject] = key
         try:
             checked = date.fromisoformat(fields["Checked"])
             due = None if fields["Review"] == "none" else date.fromisoformat(fields["Review"])
@@ -86,6 +96,9 @@ def inspect_vault(root, today):
                 problems.append(f"{key} check evidence {ref} ({sources.get(ref, 'unknown')})")
         if current and (not due or due > today):
             notes[key] = (fields, raw)
+    for scope, name in sorted(active.keys() & disputed.keys()):
+        subject = scope, name
+        problems.append(f"{active[subject]} conflicts with disputed {disputed[subject]} at {scope}/{name}")
     return notes, problems, reminders
 
 
@@ -114,7 +127,7 @@ def main(argv=None):
             print("Vault needs review. Run check before recall.", file=sys.stderr)
             return 1
         for key, (fields, raw) in notes.items():
-            if fields["Scope"] == args.scope and fields["Topic"] == args.query:
+            if fields["Scope"] == args.scope and args.query in topics(fields):
                 path = f"{root.name}/notes/{key}.md"
                 if len(raw) > 2400 or len(raw.splitlines()) > 50:
                     print(f"Review the complete note at {path}. Too long for quick recall.")

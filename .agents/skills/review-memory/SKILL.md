@@ -12,7 +12,13 @@ This skill schedules nothing.
 1. Run `python3 memory.py check` and inspect the relevant files directly.
    Look for two different topics that answer the same question, stale
    instructions, expired commitments and unsupported inferences. The
-   checker cannot find semantic contradictions. After a move or rename,
+   checker cannot infer undeclared synonyms. Group related notes by the
+   question they answer, including renamed projects and alternate terms.
+   Compare scope, dates and authority. For failures match item, version,
+   symptom and measurement before merging. Record confirmed
+   synonyms as aliases on one current note. Keep distinct decisions separate.
+   Review repeated misses together before proposing a rule per distinct cause.
+   After a move or rename,
    follow the old path from the agent entry point. Fix stale pointers at
    their source. If a fact changes every run, keep the lookup procedure
    instead of yesterday’s result.

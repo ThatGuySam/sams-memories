@@ -35,15 +35,20 @@ from yours.
    date, evidence, limits and what would change the conclusion. Add one link
    under that question in `docs/research/README.md`. Keep dated observations
    intact. Link follow-ups to earlier studies.
-3. Use a single handoff per topic. Link to the study and name one next check.
-   On the second pass, update the handoff instead of starting another one.
+3. Use one handoff per topic. Split bugs by affected item and symptom. Link to the study and name one next check.
+   Update it in place. Separate prior evidence from the current task.
+   For a failed test, keep the target, revision, exact settings, observed
+   result and when to retry. Distinguish a proposed fix from a verified one.
+   For a deferred idea, keep the reason and what would reopen it.
+   Require explicit approval from the designated authority. Name the decision maker
+   and any outstanding approval. Keep unknowns explicit.
 4. Only after an authorized decision, use [Remember](.agents/skills/remember/SKILL.md)
    to update the short answer. Record the decision source in `vault/sources.md`.
    Link the evidence without copying the report. Keep implementation and
    tests in their own project.
 5. Reopen the files and follow the links in both directions. Run
    `python3 memory.py check` for the vault. That check cannot validate a
-   study or its links. On withdrawal, check the index, studies, summaries
+   study or its links. On withdrawal, check aliases, the index, studies, summaries
    and handoffs as well as the notes.
 
 For a shared private copy, review the remote, readers and history first.

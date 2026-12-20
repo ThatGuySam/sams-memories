@@ -93,6 +93,32 @@ class VaultTests(unittest.TestCase):
         self.assertTrue(flags)
         self.assertNotIn("pickup", notes)
 
+    def test_aliases(self):
+        original = self.note.read_text()
+        def assign(names):
+            self.note.write_text(original.replace("Topic: pickup", f"Topic: pickup\nAliases: {names}"))
+        assign("collection box-pickup")
+        for name in ("collection", "box-pickup"):
+            self.assertEqual(self.run_cli("recall", name, "--scope", "home"),
+                             self.run_cli("recall", "pickup", "--scope", "home"))
+        self.assertEqual(self.run_cli("recall", "collection", "--scope", "office")[0], 1)
+        for names in ("pickup", "bad!", "a a", "", "foo\nAliases: bar"):
+            assign(names)
+            self.assertEqual(self.run_cli("check")[0], 1)
+        assign("collection")
+        other = self.note.with_name("other.md")
+        for topic in ("collection", "different\nAliases: collection"):
+            other.write_text(original.replace("Topic: pickup", f"Topic: {topic}"))
+            self.assertIn("conflicts", self.run_cli("check")[1])
+            self.assertNotIn("Saturday", self.run_cli("recall", "pickup", "--scope", "home")[1])
+        other.write_text(original.replace("Topic: pickup", "Topic: collection").replace("current", "disputed"))
+        self.assertIn("home/collection", self.run_cli("check")[1])
+        for name in ("collection", "pickup"):
+            self.assertEqual(self.run_cli("recall", name, "--scope", "home")[0], 1)
+        other.write_text(other.read_text().replace("disputed", "retired"))
+        self.assertIn("Saturday", self.run_cli("recall", "collection", "--scope", "home")[1])
+        self.assertEqual(self.run_cli("check")[0], 0)
+
     def test_duplicate(self):
         shutil.copy(self.note, self.note.with_name("copy.md"))
         self.assertIn("conflicts", self.run_cli("check")[1])

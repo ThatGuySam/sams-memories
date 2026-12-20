@@ -27,6 +27,7 @@ next task, lead with what that person will need.
 | Implementation and tests | Their owning project, linked from the study |
 
 In Sam's Memories, read MEMORY.md and the private vault's access policy.
+For handoffs use the bundled PARK.md when available. Keep these limits.
 Keep documents beside the vault, outside automatic recall. Use the local
 remember skill before changing any memory. Parking alone grants no permission
 to promote a proposal, change a decision or add a new standing instruction.

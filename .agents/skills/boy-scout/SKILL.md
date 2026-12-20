@@ -19,7 +19,9 @@ Work within the authorized change. A helpful correction can itself be the cleanu
    notes, instructions and handoffs. Fix dependent claims too. If uncertain,
    flag the conflict and withhold it from recall. Open a changed link or run
    the named check. Never append a second rule to cancel a stale one. Keep
-   the reason beside the surviving rule. Avoid cosmetic edits.
+   the reason and unaffected constraints beside the surviving rule.
+   Reconcile aliases before saving. Keep unexplained misses in the task
+   handoff for review. Rewrite shared policy only with authorization. Avoid cosmetic edits.
 3. **Keep the next prompt small** — Preserve the decision, its reason, a
    pointer to evidence and any open question. Move task state out of durable
    notes. If an agent repeats a rejected answer, use

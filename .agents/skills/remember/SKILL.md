@@ -18,7 +18,7 @@ Read MEMORY.md. If access is read-only, propose a patch and say it is unsaved.
    and whether the group decided, proposed or merely discussed something.
    Keep weekdays as stated. Never invent a calendar date from a weekday.
    Keep decisions separate from commitments. Record owner and due date only if
-   explicit. State unknowns. Never infer consent or assign work from silence.
+   explicit. Positive feedback alone cannot authorize action. State unknowns. Never infer consent or assign work from silence.
 4. Add a short source locator with a stable ID. Pending evidence stays out of
    notes. Preserve the distinction between what someone said, what an artifact
    proves and what you inferred. A repeated guess remains a guess. Use the

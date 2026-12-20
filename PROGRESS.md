@@ -81,3 +81,8 @@ Added Pi, Obsidian editing and opt-in wrap-up guidance. Exercise history only on
 The 1280×640 social card is in assets/social-preview.png. Render its SVG source with rsvg-convert using Liberation Sans and JetBrains Mono NF. The default GitHub card was still active before publication. Upload the PNG in Settings → Social preview and verify usesCustomOpenGraphImage before announcing it.
 
 The banner now heads the README above the responsive demo. Use social-square.png for square posts and icon.svg or icon-64.png for small placements. The GitHub Settings upload is still pending.
+
+Handoffs distinguish current work, past tests and approval. Optional topic
+aliases share a scoped answer. Check disputed overlap before reusing a name.
+Before adding aliases, update every reader. Next exercise a real rename
+with the owner's approved copy.
