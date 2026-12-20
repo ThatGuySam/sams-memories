@@ -63,3 +63,5 @@ GitHub selected both animated layouts and reduced-motion stills. Recheck the rev
 Updated both demo layouts and reduced-motion stills to show new-project preferences. Check GitHub assets after pushing.
 
 Neutral terminal comparison and CLI-first features added. Check the published picture and the OpenCode guide link after release.
+
+Moved the cross-agent handoff recap to the first example. Check the rendered prompt after publishing.

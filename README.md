@@ -43,6 +43,14 @@ save my private data.
 
 ## Try it
 
+### Pick up where Claude Code left off
+
+```text
+Hey Codex, recap the
+handoff we created with
+Claude Code yesterday.
+```
+
 ### Stop repeating the same correction
 
 ```text
@@ -59,17 +67,6 @@ Write my release notes
 in my usual style.
 Use approved changes.
 Keep proposals separate.
-```
-
-### Switch agents mid-task
-
-```text
-Find the latest project
-handoff in my memories.
-Check what changed and
-skip fixes we tried.
-Run the next safe check
-and show me the result.
 ```
 
 ## Keep it private
