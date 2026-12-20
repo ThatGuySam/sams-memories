@@ -1,5 +1,9 @@
 # Sam's Memories
 
+For installation or another device follow [START.md](START.md).
+For backups follow [IMPORT.md](IMPORT.md). For everyday requests use
+[memories](.agents/skills/memories/SKILL.md).
+
 Read [PROJECT.md](PROJECT.md) for template development. For memory work start
 with [MEMORY.md](MEMORY.md). Use the owner's designated private copy. Example
 data is fictional. For the README exercise, use the policy in the root

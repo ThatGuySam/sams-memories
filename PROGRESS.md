@@ -16,3 +16,8 @@
   the included Park instructions. All 13 tests passed, including the check
   that 100 sibling studies leave the current answers unchanged. The staged
   secret scan passed. Only fictional data belongs in the template.
+
+## Guided setup
+
+Added a public setup prompt, optional snapshot import and two skill entries.
+Next check fresh-chat recall on each supported client as access permits.

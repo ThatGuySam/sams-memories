@@ -8,43 +8,56 @@ This is a Markdown starter for personal or team memory. You can read every
 note, change agents, and check what the next conversation will find.
 It runs without an account, database, background process or model API.
 
-## Try it in a minute
+## Get started
 
-Give an agent with file access this prompt in the starter folder.
+Paste this into the AI app you already use. You can try it on your phone
+without GitHub. For lasting memory, give it a **separate private copy**.
+You don't need to put anything in your other projects.
 
-> Read AGENTS.md. Use only the fictional example folder for this exercise.
-> When do I pick up my vegetable box? What changed? When is the club pickup?
-> Who is going? Cite the files and leave them untouched.
-
-Expect Saturday instead of Tuesday, Thursday for the club, and **unknown**
-for the volunteer. See the [correction](example/notes/pickup.md),
-[previous answer](example/notes/old-pickup.md) and [club decision](example/notes/seeds.md).
-
-Prefer a terminal? With Python 3.10 or later, try these read-only commands.
-
-```sh
-python3 memory.py --example check
-python3 memory.py --example find pickup --scope home
-python3 memory.py --example index
+```text
+Set up Sam's Memories with me. Read https://raw.githubusercontent.com/ThatGuySam/sams-memories/main/START.md and follow the route for this app. Show me a result before asking for account access.
 ```
 
-## Make it yours
+Can't open the link? Attach [START.md](START.md) and the guide it asks for.
+For a writable copy, [create a private repo](https://github.com/ThatGuySam/sams-memories/generate)
+or [download and unzip](https://github.com/ThatGuySam/sams-memories/archive/refs/heads/main.zip)
+into a private folder. Open that folder in your agent and say “Read START.md.”
+A download alone doesn't connect your apps.
 
-1. Use **Use this template** to create a **private** repository or download
-   a local copy. Check who has access before connecting an agent. Keep a
-   separate copy for each audience.
-2. Open the folder in your agent and paste the prompt below. For a chat
-   project, use [these instructions](CHATGPT-PROJECT-INSTRUCTIONS.md) and
-   connect a private copy it can actually read. A read-only agent can draft
-   an update. You still need a writer to save it.
-3. Start a fresh chat and ask the same question without supplying the answer.
-   Ask for the file and source. Correct it once and repeat the test.
+### Optional · bring your memories with you
 
-> Read AGENTS.md and MEMORY.md. Set up an empty vault for me. Ask who can
-> read and write it, what to leave out, and what counts as evidence. Create
-> vault/access.md, vault/sources.md and vault/notes/ using FORMAT.md. Don't
-> copy the examples. Ask me for one thing I want remembered, save it, and
-> show me how you verified it. Keep everything local.
+Setup offers this once. You can skip it and come back anytime.
+
+```text
+Help me back up what this app remembers. Read https://raw.githubusercontent.com/ThatGuySam/sams-memories/main/IMPORT.md and show me what's available before saving anything.
+```
+
+## Try one of these
+
+**Recover a decision**
+
+```text
+What did we decide about [topic]? Show me what changed and cite the original note.
+```
+
+**Pick up where you left off**
+
+```text
+Resume [project] from my last handoff. What's the first thing I can do in ten minutes?
+```
+
+**Stop repeating yourself**
+
+```text
+Remember that I prefer three bullets for weekly updates only. Show me what that replaces and use it to draft my next update.
+```
+
+## Check the connection
+
+In a new chat ask for the saved preference without giving away the answer.
+Ask for the note path and evidence. If the agent only produced a draft,
+save it in your private copy first. [Connect another agent](setup/desktop.md)
+to the same files.
 
 **Your vault is ignored by Git by default.** To share it with another agent
 on this machine, point that agent at the same folder and policy. For a team,

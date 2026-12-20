@@ -91,14 +91,15 @@ class VaultTests(unittest.TestCase):
         self.assertEqual((root / "CLAUDE.md").read_text().strip(), "@AGENTS.md")
         paths = [root / name for name in ("AGENTS.md", "README.md", "PROJECT.md",
                                            "MEMORY.md", "WHY.md", "FORMAT.md", "PARK.md")]
-        paths.extend([*root.glob(".agents/skills/*/SKILL.md"),
+        paths.extend([root / "START.md", root / "IMPORT.md", *root.glob("setup/*.md"),
+                 *root.glob(".agents/skills/*/SKILL.md"),
                  *root.glob("example/**/*.md"), *root.glob("example-docs/**/*.md")])
         for path in paths:
             prose = re.sub(r"^```.*?^```[ \t]*$", "", path.read_text(), flags=re.M | re.S)
             for link in re.findall(r"\]\(([^)]+)\)", prose):
                 if not link.startswith("https://"):
                     self.assertTrue((path.parent / link).is_file(), (path, link))
-        for name in ("sams-park", "boy-scout", "review-memory", "reset-context", "remember"):
+        for name in ("memories", "setup-memories", "sams-park", "boy-scout", "review-memory", "reset-context", "remember"):
             self.assertTrue((root / ".claude/skills" / name / "SKILL.md").is_file())
 
     def test_parked_studies_do_not_change_recall(self):
