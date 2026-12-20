@@ -23,7 +23,7 @@ and follow START.md.
 Setup offers a preview after your first result. You can also start here.
 
 ```text
-Preview saved preferences.
+Preview my preferences.
 On GitHub, open the repo
 ThatGuySam/sams-memories
 and follow IMPORT.md.
@@ -47,14 +47,14 @@ where you saved it.
 ```text
 Write my release notes
 in my usual style.
-Use only approved changes.
-List proposals separately.
+Use approved changes.
+Keep proposals separate.
 ```
 
 ### Switch agents mid-task
 
 ```text
-Find this project’s latest
+Find the latest project
 handoff in my memories.
 Check what changed and
 skip fixes we tried.
